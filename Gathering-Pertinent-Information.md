@@ -1,1 +1,3 @@
 # Introduction
+
+With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture.   
