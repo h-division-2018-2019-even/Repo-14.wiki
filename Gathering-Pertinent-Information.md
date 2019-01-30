@@ -1,6 +1,6 @@
 # Introduction
 
-With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify lot of factors whic 
+With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify the type and quantity of minerals present in the soil and estimate the amount which might be present in high quantities. 
     
 
 # Existing solutions for given problem 
@@ -13,5 +13,9 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 ## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
+
+ RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.
+
+https://technology.nasa.gov/patent/KSC-TOPS-7
 
 
