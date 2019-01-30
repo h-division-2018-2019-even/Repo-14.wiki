@@ -10,6 +10,7 @@ Some of the existing solutions to the given problem are mentioned below:
 ## The BADGERS (RoBot for Autonomous unDerGround trenchless opERations, mapping and navigation)
 
 This robot was designed to drill,manoeuvre, localise, map and navigate in the underground space and was also equipped with tools for making vertical and horizontal pipelines. It has drill in the front and a 3D printer module at the back which sends data back for analysis.
+https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
 ## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
 
