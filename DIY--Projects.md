@@ -13,4 +13,11 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 
 
-3.
+3. Robotic arm control with arduino
+
+    https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
+
+<p align="center"><img src="https://cdn.instructables.com/FJ5/OCCN/IXLAG8SQ/FJ5OCCNIXLAG8SQ.LARGE.jpg?auto=webp&width=600"></p>
+
+
+4.
