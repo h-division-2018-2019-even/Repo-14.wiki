@@ -17,5 +17,6 @@ https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-rob
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.
 
 https://technology.nasa.gov/patent/KSC-TOPS-7
+https://www.youtube.com/watch?v=i9TaqhaKdYY
 
 
