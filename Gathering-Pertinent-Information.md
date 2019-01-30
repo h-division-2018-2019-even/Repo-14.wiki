@@ -1,3 +1,16 @@
 # Introduction
 
-With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture.   
+With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify lot of factors whic 
+    
+
+# Existing solutions for given problem 
+
+Some of the existing solutions to the given problem are mentioned below: 
+
+## The BADGERS (RoBot for Autonomous unDerGround trenchless opERations, mapping and navigation)
+
+This robot was designed to drill,manoeuvre, localise, map and navigate in the underground space and was also equipped with tools for making vertical and horizontal pipelines. It has drill in the front and a 3D printer module at the back which sends data back for analysis.
+
+## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
+
+
