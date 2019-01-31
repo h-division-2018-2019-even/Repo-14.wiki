@@ -1,6 +1,9 @@
 # Introduction
+What is excavation?
+The action of excavating or digging something (generally ground).
+**Our motive is to make a excavation bot**
 
-With the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify the type and quantity of minerals present in the soil and estimate the amount which might be present in high quantities. 
+So with the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify the type and quantity of minerals present in the soil and estimate the amount which might be present in high quantities. 
     
 
 # Existing solutions for given problem 
@@ -68,5 +71,6 @@ References:
           https://www.youtube.com/watch?v=i9TaqhaKdYY
 
 [4]:https://www.popsci.com/article/technology/roboclam-digging-machine   , https://www.sciencedaily.com/releases/2014/04/140408213547.htm
+
 
 
