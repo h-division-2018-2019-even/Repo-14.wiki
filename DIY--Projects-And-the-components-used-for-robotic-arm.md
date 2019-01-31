@@ -31,3 +31,21 @@ In today's advancing world of manufacturing robot arm play's an important role i
    Used for digging out the sample from the site and storing it.
 
 <p align="center"><img src="https://www.brokk.com/uploads/2018/03/brokk110_product_hero.jpg"></p>
+
+
+
+##table of components
+
+|s.no|components     | mechanism                                                                                     |
+|----|:--------------:|---------------------------------------------------------------------------------------------:|
+| 1  |Ardino mega    |basic component used to control various devices                                                |
+|2   |stepper  motor |moves in steps to reduce power usage                                                           |
+|3   |servo motor    |control motion and final position                                                              |
+|4   |chassis        |holds the moving parts together                                                                |
+|5   |power bank     |to provide battery backup                                                                      |
+|6   |connecting wire|to connect the various components of circuits                                                  |
+|7   |switches       |to control opening and closing position                                                        |
+|8   |Ardino IDE     |use to program the ardino chip                                                                 |
+|9   |breadboard     |it is a construction base on which connections can be made                                     |
+|10  |DC motors      |working on principle that current carrying conductors experience motion inside magnetic field  |
+|11  |RF module      |it has a RF transmitter and reciever used for wireless communication                           |
