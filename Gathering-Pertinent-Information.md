@@ -20,13 +20,12 @@ Some of the existing solutions to the given problem are mentioned below:
 This robot was designed to drill,manoeuvre, localise, map and navigate in the underground space and was also equipped with tools for making vertical and horizontal pipelines. It has drill in the front and a 3D printer module at the back which sends data back for analysis.[1]
 
 
-## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
+## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator) 
 
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
 
 
-
-******MARS ROVER ROBOT 🤖******
+## MARS ROVER ROBOT 🤖
  A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission.! 
 On 26 Nov 2018 nasa becomes successful to land earth digging robot on mars. 
 Source-(motherboard.vice.com)
