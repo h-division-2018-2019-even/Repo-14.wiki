@@ -7,7 +7,7 @@
  
 | S.No     | Questions                                 | It helps to establish  |
 | -------- |:-----------------------------------------:| ----------------------:|
-| 1        | Who will use the product?                 |     Objective           | 
+| 1        | Who will use the product?                 |     Objective          | 
 | 2        | Will it have any safety measures?         |                        |
 | 3        | Will it have belts and wheels?            |                        | 
 | 4        | Will it have any educational use?         |                        |  
@@ -20,4 +20,11 @@
 |11        | Will There be any light on the bot?       |                        |  
 |12        | Will it be able to work on any terrain?   |                        |
  
- 
+##Observation after basic survey
+
+| S.No     | Observation and Lit. survey                               |  Requirements               |
+| -------- |:--------------------------------------------------------: | --------------------------: |
+|  1       |Based on its ability to maneuver in any kind of terrain    | It should be durable        |
+|  2       |As it will be carrying sample                              | It should be stable         |
+|  3       | As it will carry sample                                   | It should have large storage| 
+|  4       |  Material used to make Chassis of bot                     | Convenient and light weight | 
