@@ -21,4 +21,6 @@ In today's advancing world of manufacturing robot arm play's an important role i
 <p align="center"><img src="https://cdn.instructables.com/FJ5/OCCN/IXLAG8SQ/FJ5OCCNIXLAG8SQ.LARGE.jpg?auto=webp&width=600"></p>
 
 
-4.
+4.ROBOTIC CRANE
+
+  A dual motor crane used for lifting the materials from ground level and transferring it to the other side by use of a robotic arm![](http://3.imimg.com/data3/HU/WT/MY-2119819/automation-and-robotics-500x500.jpg)
