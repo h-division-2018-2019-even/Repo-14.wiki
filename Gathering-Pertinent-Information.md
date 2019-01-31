@@ -50,7 +50,7 @@ Source-(motherboard.vice.com)
   <img width="460" height="300" src="https://www.sciencedaily.com/images/2014/04/140408213547_1_540x360.jpg">
 </p>
  
-It was based on the Atlantic razor clam, which is known for its amazing digging capability. So engineers at MIT stole a few tricks from the slim, candy bar–size mollusk to build an efficient aquatic machine called RoboClam.It is able to dig with extreme efficiency by transforming the surrounding soil from a solid into a liquid, and could have a variety of applications from anchoring underwater robots to subsea cable installation and mine neutralization.
+It was based on the Atlantic razor clam, which is known for its amazing digging capability. So engineers at MIT stole a few tricks from the slim, candy bar–size mollusk to build an efficient aquatic machine called RoboClam.It is able to dig with extreme efficiency by transforming the surrounding soil from a solid into a liquid, and could have a variety of applications from anchoring underwater robots to subsea cable installation and mine neutralization.[4]
 
 
 
@@ -67,5 +67,6 @@ References:
 [2]:https://technology.nasa.gov/patent/KSC-TOPS-7 ,
           https://www.youtube.com/watch?v=i9TaqhaKdYY
 
+[4]:https://www.popsci.com/article/technology/roboclam-digging-machine   , https://www.sciencedaily.com/releases/2014/04/140408213547.htm
 
 
