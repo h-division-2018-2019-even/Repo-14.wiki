@@ -23,4 +23,11 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 4.ROBOTIC CRANE
 
-  A dual motor crane used for lifting the materials from ground level and transferring it to the other side by use of a robotic arm![](http://3.imimg.com/data3/HU/WT/MY-2119819/automation-and-robotics-500x500.jpg)
+  A dual motor crane used for lifting the materials from ground level and transferring it to the other side by use of a robotic arm<p align="center"><img src="http://3.imimg.com/data3/HU/WT/MY-2119819/automation-and-robotics-500x500.jpg"></p>
+
+
+5.# ROBOT DIGGING MACHINE
+
+   Used for digging out the sample from the site and storing it.
+
+<p align="center"><img src="https://www.brokk.com/uploads/2018/03/brokk110_product_hero.jpg"></p>
