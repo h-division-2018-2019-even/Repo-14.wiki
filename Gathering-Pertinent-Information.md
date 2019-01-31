@@ -9,14 +9,22 @@ Some of the existing solutions to the given problem are mentioned below:
 
 ## The BADGERS (RoBot for Autonomous unDerGround trenchless opERations, mapping and navigation)
 
-This robot was designed to drill,manoeuvre, localise, map and navigate in the underground space and was also equipped with tools for making vertical and horizontal pipelines. It has drill in the front and a 3D printer module at the back which sends data back for analysis.
-https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+This robot was designed to drill,manoeuvre, localise, map and navigate in the underground space and was also equipped with tools for making vertical and horizontal pipelines. It has drill in the front and a 3D printer module at the back which sends data back for analysis.[1]
+
 
 ## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
 
- RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.
-
-https://technology.nasa.gov/patent/KSC-TOPS-7
-https://www.youtube.com/watch?v=i9TaqhaKdYY
+ RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
 
 
+
+
+
+
+
+
+
+References:
+[1]:https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+[2]:https://technology.nasa.gov/patent/KSC-TOPS-7 ,
+          https://www.youtube.com/watch?v=i9TaqhaKdYY
