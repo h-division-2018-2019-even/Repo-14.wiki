@@ -1,0 +1,1 @@
+ISRO in its next Chandryan project is willing to have an autonomous excavation bot which can be helpful for collecting sample (mud,sand or gravel) for scientific study. 
