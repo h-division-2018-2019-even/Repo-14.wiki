@@ -36,4 +36,6 @@ Client: Doddesh Maerbal
 
 |S.no       | objectives               |
 |-----------|:-------------------------|
-|1.
+|1.         |The bot should be stable  |
+|2.         |It should be able to withstand 
+             any 
