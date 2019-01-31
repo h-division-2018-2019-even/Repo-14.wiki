@@ -31,3 +31,9 @@ Client: Doddesh Maerbal
 |  2       |As it will be carrying sample                              | It should be stable         |
 |  3       | As it will carry sample                                   | It should have large storage| 
 |  4       |  Material used to make Chassis of bot                     | Convenient and light weight | 
+
+##Client's objectives
+
+|S.no       | objectives               |
+|-----------|:-------------------------|
+|1.
