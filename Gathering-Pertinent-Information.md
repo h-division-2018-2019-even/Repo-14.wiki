@@ -9,7 +9,10 @@ Some of the existing solutions to the given problem are mentioned below:
 
 ## The BADGERS (RoBot for Autonomous unDerGround trenchless opERations, mapping and navigation)
 
-![Fig 1.  BADGER concept ](https://badger-robotics.eu/badger/system/files/pictures/concept.png)
+
+<p align="center">
+  <img width="460" height="300" src="(https://badger-robotics.eu/badger/system/files/pictures/concept.png)">
+</p>
 
 
 
@@ -20,6 +23,15 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 ## RASSOR (Regolith Advanced Surface Systems Operations Robot (RASSOR) Excavator)
 
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
+
+
+
+******MARS ROVER ROBOT 🤖******
+ A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission.! 
+On 26 Nov 2018 nasa becomes successful to land earth digging robot on mars. 
+Source-(motherboard.vice.com)
+![Earth digging bot]**
+(https://goo.gl/images/wZ5mwx)
 
 
 
@@ -35,11 +47,5 @@ References:
 [2]:https://technology.nasa.gov/patent/KSC-TOPS-7 ,
           https://www.youtube.com/watch?v=i9TaqhaKdYY
 
-******MARS ROVER 🤖 ROBOT******
-A Mars rover is a motor vehicle that propels itself across the surface of the planet Mars upon arrival. It was built by NASA at the time of their Mars mission.![Driving works](https://en.m.wikipedia.org/wiki/File:Driving_Distances_on_Mars_and_the_Moon.png) 
-On 26 Nov 2018 nasa becomes successful to land earth digging robot on mars. 
-Source-(motherboard.vice.com)
-![Earth digging bot]**
-(https://goo.gl/images/wZ5mwx)
 
-Our team's motive is to form that type of robot but at very small scale(like a project)
+
