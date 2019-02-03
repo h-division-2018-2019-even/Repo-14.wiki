@@ -42,7 +42,7 @@ Client: Doddesh Maerbal
 |4.         |It should be wireless controlled|
 |5.         |It should be should be able to transport sample effectively       | 
 
-##Pair-Wise Comparison Chart[PCC]📝
+## Pair-Wise Comparison Chart[PCC]📝
 
 |Objectives  |Stability | easy to use|durability|portability| Total|
 |------------|:--------:|:----------:|:---------:|:---------:|:----|  
