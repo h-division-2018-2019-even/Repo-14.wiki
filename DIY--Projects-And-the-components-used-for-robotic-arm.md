@@ -1,4 +1,4 @@
-#1. ARDUINO  ROBOT ARM PROJECT
+# 1. ARDUINO  ROBOT ARM PROJECT
     
 In today's advancing world of manufacturing robot arm play's an important role in  many devices. They are used for various purpose like welding, assembling, packing and many more.
             This arduino project consists of a robotic arm made from 3D printer ,servo motors and all these is controlled using an Arduino Nano.
