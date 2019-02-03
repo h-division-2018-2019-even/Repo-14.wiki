@@ -9,11 +9,11 @@ Client: Doddesh Maerbal
 ## Questions
  
 | S.No     | Questions                                 | It helps to establish  |
-| -------- |:-----------------------------------------:| ----------------------:|
+| -------- |-| ----------------------:|
 | 1        | Who will use the product?                 |     Objective          | 
 | 2        | Will it have any safety measures?         |                        |
 | 3        | Will it have belts and wheels?            |                        | 
-| 4        | Will it have any educational use?         |                        |  
+| 4        | What will be the average weight of the sample to be picked?   |                        |  
 | 5        | Will it have camera?                      |                        | 
 | 6        | For how many hours should it work?        |     Constraint         |
 | 7        | What should the cost be?                  |                        |
