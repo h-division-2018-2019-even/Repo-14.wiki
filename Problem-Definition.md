@@ -67,9 +67,21 @@ Client: Doddesh Maerbal
 1.It should not cost more than Rs.4000.
 2.It should work at least 2 hours when fully charged.
 3.It should weight about 3.5 kg.
-4.It should be able to carry about 400 grams of sample at time.
+4.It should be able to carry about 400 grams of sample at a time.
 
 ## Problem Definition Version 1.2
 
-##  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have high durability and should be able to transfer sample effectively.It should not cost more than Rs.4000 ,able to work about 2 hours when fully charged,it should weight about 3.5 kg and it should be able to carry 400 grams of sample at time.
+##  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have high durability and should be able to transfer sample effectively.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg and should be able to carry aboult 400 grams of samples at  a time.
+
+## List of Functions
+
+1.It should be able travel long distances.
+2.It will have lights .
+3.It should be able to move on any terrain.
+
+## Problem Definition Version 1.3
+
+## ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have high durability and should be able to transfer sample effectively.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg and should be able to carry aboult 400 grams of samples at  a time.
+It will be able to travel long distances ,it will have lights and should able to move on any terrain.
+
 
