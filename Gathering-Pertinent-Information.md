@@ -16,7 +16,7 @@ Some of the existing solutions to the given problem are mentioned below:
 <p align="center">
   <img width="460" height="300" src="https://badger-robotics.eu/badger/system/files/pictures/concept.png">
 </p>
- Fig 1. Working of BADGER
+                                           Fig 1. Working of BADGER
 
 
 
@@ -29,7 +29,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 <p align="center">
   <img width="460" height="300" src="https://www.nasa.gov/images/content/721704main_RASSORhill-climbing226x.jpg">
 </p>
- Fig 2. RASSOR 
+                                                    Fig 2. RASSOR 
 
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
 
@@ -39,7 +39,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 <p align="center">
   <img width="460" height="300" src="https://mars.nasa.gov/system/news_items/main_images/8403_PIA04413.jpg">
 </p>
- Fig 3. MARS Rover Bot
+                                           Fig 3. MARS Rover Bot
 
 
 A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission.! 
@@ -99,17 +99,17 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 ## Table of components
 
+
 |S.No | Components   | Type         |  Mechanism                                 | Links    |                                                                                   
-|----|:--------------:|:------------:|:------------------------------------------:|
-| 1  |Arduino mega   | Electrical |                                                                             
-          
-|2   |stepper  motor | Electrical |moves in steps to reduce power usage                                                           
-|3   |servo motor    | Electrical |control motion and final position                                                              
-|4   |chassis        | Mechanical |holds the moving parts together                                                                
-|5   |power bank     | Electrical | to provide battery backup                                                                      
-|6   |connecting wire| Electrical |to connect the various components of circuits                                                  
-|7   |switches       | Mechanical |to control opening and closing position                                                        
-|8   |Arduino IDE    | Electrical |use to program the arduino chip                                                                
-|9   |breadboard     | Electrical |it is a construction base on which connections can be made                                     
-|10  |DC motors      | Electrical |  
-|11  |RF module      | Electrical|it has a RF transmitter and reciever used for wireless communication                           
+|----|--------------|------------|------------------------------------------|------|  
+| 1  |Arduino mega   | Electrical |Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.| https://learn.sparkfun.com/tutorials/what-is-an-arduino/all |                                                                       
+|2   |stepper  motor | Electrical |It is is an electromechanical device it converts electrical power into mechanical power.The stepper motor uses the theory of operation for magnets to make the motor shaft turn a precise distance when a pulse of electricity is provided. The stator has eight poles, and the rotor has six poles  | https://www.elprocus.com/stepper-motor-types-advantages-applications/  |                                                      
+|3   |servo motor    | Electrical |Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.  |https://circuitdigest.com/article/servo-motor-basics   |                                                     
+|4   |chassis        | Mechanical |It is defined as the most basic framework for a manmade structure of a model. At the most basic level, the chassis of an automobile consists of only the frame. Sometimes the chassis will include not only the frame, but also the wheels, transmission and much more        | http://bieap.gov.in/Pdf/automobilechasis.pdf  |                                                    
+|5   |power bank     | Electrical | To provide required power for working               | https://www.quora.com/How-does-the-Power-Bank-work  |                                                    
+|6   |connecting wire| Electrical |To connect the various components of circuits.Connecting wires. Connecting wires allows an electrical current to travel from one point on a circuit to another because electricity needs a medium through which it can move. Most of the connecting wires are made up of copper or aluminum.| https://buddymantra.in/connecting-wires/|                                                  
+|7   |switches       | Mechanical | They are used for allowing current to pass or prevents it's flow for certain conditions.Switch is an electrical component which can make or break electrical circuit automatically or manually. Switch is mainly works with ON (open) and OFF (closed) mechanism. Numerous circuits hold switches that control how the circuit works or actuate different characteristics of the circuit.      |https://www.elprocus.com/switches-types-working/ |                                                
+|8   |Arduino IDE    | Electrical | Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino and Genuino hardware to upload programs and communicate with them.                |https://www.arduino.cc/en/guide/environment |                                               
+|9   |breadboard     | Electrical |It is a construction base on which connections can be made.breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. | http://wiring.org.co/learning/tutorials/breadboard/ |                                    
+|10  |DC motors      | Electrical | Motor is an electrical machine which converts electrical energy into mechanical energy. ... When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.                                                          |https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html   |
+|11  |RF module      | Electrical|It has a RF transmitter and reciever used for wireless communication.An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4. The transmission occurs at the rate of 1Kbps - 10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.  | https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver|                         
