@@ -41,4 +41,7 @@ Client: Doddesh Maerbal
 |3.         |It should be easy to use        |
 |4.         |It should be wireless controlled|
 |5.         |It should be should be able to transport sample effectively       | 
-               
+
+##Pair-Wise Comparison Chart[PCC]📝
+|Objectives  |Stability | easy to use|durability|portability|
+|------------|:|:|:|:|             
