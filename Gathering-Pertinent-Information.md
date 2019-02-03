@@ -42,10 +42,8 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
                                            Fig 3. MARS Rover Bot
 
 
-A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission.! 
-On 26 Nov 2018 NASA becomes successful to land earth digging robot on mars. 
-Source-(motherboard.vice.com)
-![Earth digging bot]**
+A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission. It has many advantages over stationary landers. The rover can examine and analyse more territory . They  place themselves in sunny positions to weather winter months, and they have advance knowledge of how to perform very remote robotic vehicle control. 
+
 
 
 ## RoboCalm 🤖
@@ -62,7 +60,7 @@ It was based on the Atlantic razor clam, which is known for its amazing digging 
 
 
 
-
+# DIY Projects
 
 
 
@@ -155,3 +153,10 @@ In today's advancing world of manufacturing robot arm play's an important role i
   <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Dozer%20RC%2003_Gallery.jpg?itok=tTJd4ULj">
 </p>
                        
+## References
+
+[1]:https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+
+[2]:https://technology.nasa.gov/patent/KSC-TOPS-7 , https://www.youtube.com/watch?v=i9TaqhaKdYY
+
+[3]:
