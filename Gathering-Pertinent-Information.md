@@ -14,7 +14,7 @@ Some of the existing solutions to the given problem are mentioned below:
 
 
 <p align="center">
-  <img width="460" height="300" src="(https://badger-robotics.eu/badger/system/files/pictures/concept.png)">
+  <img width="460" height="300" src="https://badger-robotics.eu/badger/system/files/pictures/concept.png">
 </p>
 
 
