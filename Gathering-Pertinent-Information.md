@@ -48,8 +48,15 @@ Source-(motherboard.vice.com)
 ![Earth digging bot]**
 
 
+## RoboCalm 🤖
 
 
+
+<p align="center">
+  <img width="460" height="300" src="https://www.sciencedaily.com/images/2014/04/140408213547_1_540x360.jpg">
+</p>
+ 
+It was based on the Atlantic razor clam, which is known for its amazing digging capability. So engineers at MIT stole a few tricks from the slim, candy bar–size mollusk to build an efficient aquatic machine called RoboClam.It is able to dig with extreme efficiency by transforming the surrounding soil from a solid into a liquid, and could have a variety of applications from anchoring underwater robots to subsea cable installation and mine neutralization.[4]
 
 
 
@@ -112,4 +119,39 @@ In today's advancing world of manufacturing robot arm play's an important role i
 |8   |Arduino IDE    | Electrical | Arduino Software (IDE) - contains a text editor for writing code, a message area, a text console, a toolbar with buttons for common functions and a series of menus. It connects to the Arduino and Genuino hardware to upload programs and communicate with them.                |https://www.arduino.cc/en/guide/environment |                                               
 |9   |breadboard     | Electrical |It is a construction base on which connections can be made.breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. | http://wiring.org.co/learning/tutorials/breadboard/ |                                    
 |10  |DC motors      | Electrical | Motor is an electrical machine which converts electrical energy into mechanical energy. ... When armature windings are connected to a DC supply, current sets up in the winding. Magnetic field may be provided by field winding (electromagnetism) or by using permanent magnets.                                                          |https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html   |
-|11  |RF module      | Electrical|It has a RF transmitter and reciever used for wireless communication.An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4. The transmission occurs at the rate of 1Kbps - 10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.  | https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver|                         
+|11  |RF module      | Electrical|It has a RF transmitter and reciever used for wireless communication.An RF transmitter receives serial data and transmits it wirelessly through RF through its antenna connected at pin4. The transmission occurs at the rate of 1Kbps - 10Kbps.The transmitted data is received by an RF receiver operating at the same frequency as that of the transmitter.  | https://www.engineersgarage.com/electronic-components/rf-module-transmitter-receiver|
+
+
+
+## Market Solution
+
+1.   CMG GROUP
+ XCMG walking excavator   http://trends.directindustry.com/xcmg/project-50713-169832.html
+<p align="center">
+  <img width="460" height="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5x55Lv0YcJ4LLiQaRoDJbPxv6kCu6umd-CnMG4tH3poWPAQSS">
+</p>
+
+2. https://www.gerotto.it/en/mini-robot-excavators/products/mining-gatto
+   
+
+
+
+<p align="center">
+  <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Mining%20Gatto%2002_Gallery.jpg?itok=35ekBrg0">
+</p>
+
+
+
+3.  https://www.gerotto.it/en/mini-robot-excavators/products/gatto-of-venice
+<p align="center">
+  <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Gatto%20di%20Venezia%2001_Gallery.jpg?itok=zYAD8h9s">
+</p>
+
+
+
+
+4. https://www.gerotto.it/en/mini-robot-excavators/products/dozer-rcv
+<p align="center">
+  <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Dozer%20RC%2003_Gallery.jpg?itok=tTJd4ULj">
+</p>
+                       
