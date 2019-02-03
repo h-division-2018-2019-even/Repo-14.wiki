@@ -42,7 +42,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
                                            Fig 3. MARS Rover Bot
 
 
-A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission. It has many advantages over stationary landers. The rover can examine and analyse more territory . They  place themselves in sunny positions to weather winter months, and they have advance knowledge of how to perform very remote robotic vehicle control. 
+A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission. It has many advantages over stationary landers. The rover can examine and analyse more territory . They  place themselves in sunny positions to weather winter months, and they have advance knowledge of how to perform very remote robotic vehicle control.[3] 
 
 
 
@@ -70,12 +70,12 @@ It was based on the Atlantic razor clam, which is known for its amazing digging 
 ## 1. ARDUINO  ROBOT ARM PROJECT
     
 In today's advancing world of manufacturing robot arm play's an important role in  many devices. They are used for various purpose like welding, assembling, packing and many more.
-            This arduino project consists of a robotic arm made from 3D printer ,servo motors and all these is controlled using an Arduino Nano.
+            This arduino project consists of a robotic arm made from 3D printer ,servo motors and all these is controlled using an Arduino Nano.[5]
 
 <p align="center"><img src="https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg"></p>
                                 
 
-## 2. Little Arm Big: a Large 3D Printed Arduino Robot Arm
+## 2. Little Arm Big: a Large 3D Printed Arduino Robot Arm[6]
 
        
 <p aling="center"><img src="https://cdn.instructables.com/FD2/NT6D/J52Q9OID/FD2NT6DJ52Q9OID.LARGE.jpg?auto=webp&width=809"></p>
@@ -87,6 +87,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
     https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
 
 <p align="center"><img src="https://cdn.instructables.com/FJ5/OCCN/IXLAG8SQ/FJ5OCCNIXLAG8SQ.LARGE.jpg?auto=webp&width=600"></p>
+    Fig Robotic arm [7]
 
 
 ## 4.ROBOTIC CRANE
@@ -96,7 +97,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 ## 5. ROBOT DIGGING MACHINE
 
-   Used for digging out the sample from the site and storing it.
+   Used for digging out the sample from the site and storing it.[8]
 
 <p align="center"><img src="https://www.brokk.com/uploads/2018/03/brokk110_product_hero.jpg"></p>
 
@@ -159,4 +160,14 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 [2]:https://technology.nasa.gov/patent/KSC-TOPS-7 , https://www.youtube.com/watch?v=i9TaqhaKdYY
 
-[3]:
+[3]:https://en.wikipedia.org/wiki/Mars_rover
+
+[4]:https://www.popsci.com/article/technology/roboclam-digging-machine   , https://www.sciencedaily.com/releases/2014/04/140408213547.htm
+
+[5]:https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
+
+[6]:https://www.instructables.com/id/LittleArm-Big/
+
+[7]:https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
+
+[8]:https://www.brokk.com/product/brokk-170/
