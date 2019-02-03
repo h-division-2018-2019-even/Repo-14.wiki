@@ -132,7 +132,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 
 2. https://www.gerotto.it/en/mini-robot-excavators/products/mining-gatto
-   <p align="center">
+<p align="center">
   <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Mining%20Gatto%2002_Gallery.jpg?itok=35ekBrg0">
 </p>
 
