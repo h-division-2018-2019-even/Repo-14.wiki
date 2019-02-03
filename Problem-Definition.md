@@ -34,8 +34,11 @@ Client: Doddesh Maerbal
 
 ##Client's objectives
 
-|S.no       | objectives               |
-|-----------|:-------------------------|
-|1.         |The bot should be stable  |
-|2.         |It should be able to withstand 
-             any 
+|S.no       | objectives                     |
+|-----------|:-----------------------------: |
+|1.         |The bot should be stable        |
+|2.         |The bot should be durable       |
+|3.         |It should be easy to use        |
+|4.         |It should be wireless controlled|
+|5.         |It should be shockproof         | 
+               
