@@ -40,5 +40,5 @@ Client: Doddesh Maerbal
 |2.         |The bot should be durable       |
 |3.         |It should be easy to use        |
 |4.         |It should be wireless controlled|
-|5.         |It should be shockproof         | 
+|5.         |It should be should be able to transport sample effectively       | 
                
