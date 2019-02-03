@@ -32,6 +32,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
                                                     Fig 2. RASSOR 
 
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
+[3]
 
 
 ## MARS ROVER ROBOT 🤖
@@ -42,7 +43,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
                                            Fig 3. MARS Rover Bot
 
 
-A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission. It has many advantages over stationary landers. The rover can examine and analyse more territory . They  place themselves in sunny positions to weather winter months, and they have advance knowledge of how to perform very remote robotic vehicle control.[3] 
+A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission. It has many advantages over stationary landers. The rover can examine and analyse more territory . They  place themselves in sunny positions to weather winter months, and they have advance knowledge of how to perform very remote robotic vehicle control.[4] 
 
 
 
@@ -54,7 +55,7 @@ A Mars rover is a motor vehicle that propeled itself across the surface of the p
   <img width="460" height="300" src="https://www.sciencedaily.com/images/2014/04/140408213547_1_540x360.jpg">
 </p>
  
-It was based on the Atlantic razor clam, which is known for its amazing digging capability. So engineers at MIT stole a few tricks from the slim, candy bar–size mollusk to build an efficient aquatic machine called RoboClam.It is able to dig with extreme efficiency by transforming the surrounding soil from a solid into a liquid, and could have a variety of applications from anchoring underwater robots to subsea cable installation and mine neutralization.[4]
+It was based on the Atlantic razor clam, which is known for its amazing digging capability. So engineers at MIT stole a few tricks from the slim, candy bar–size mollusk to build an efficient aquatic machine called RoboClam.It is able to dig with extreme efficiency by transforming the surrounding soil from a solid into a liquid, and could have a variety of applications from anchoring underwater robots to subsea cable installation and mine neutralization.[5][6]
 
 
 
@@ -70,12 +71,12 @@ It was based on the Atlantic razor clam, which is known for its amazing digging 
 ## 1. ARDUINO  ROBOT ARM PROJECT
     
 In today's advancing world of manufacturing robot arm play's an important role in  many devices. They are used for various purpose like welding, assembling, packing and many more.
-            This arduino project consists of a robotic arm made from 3D printer ,servo motors and all these is controlled using an Arduino Nano.[5]
+            This arduino project consists of a robotic arm made from 3D printer ,servo motors and all these is controlled using an Arduino Nano.[7]
 
 <p align="center"><img src="https://howtomechatronics.com/wp-content/uploads/2018/09/DIY-Arduino-Robot-Arm-with-Smartphone-Control-600x337.jpg"></p>
                                 
 
-## 2. Little Arm Big: a Large 3D Printed Arduino Robot Arm[6]
+## 2. Little Arm Big: a Large 3D Printed Arduino Robot Arm[8]
 
        
 <p aling="center"><img src="https://cdn.instructables.com/FD2/NT6D/J52Q9OID/FD2NT6DJ52Q9OID.LARGE.jpg?auto=webp&width=809"></p>
@@ -87,7 +88,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
     https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
 
 <p align="center"><img src="https://cdn.instructables.com/FJ5/OCCN/IXLAG8SQ/FJ5OCCNIXLAG8SQ.LARGE.jpg?auto=webp&width=600"></p>
-    Fig Robotic arm [7]
+    Fig Robotic arm [9]
 
 
 ## 4.ROBOTIC CRANE
@@ -97,10 +98,9 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 ## 5. ROBOT DIGGING MACHINE
 
-   Used for digging out the sample from the site and storing it.[8]
+   Used for digging out the sample from the site and storing it.[10]
 
 <p align="center"><img src="https://www.brokk.com/uploads/2018/03/brokk110_product_hero.jpg"></p>
-
 
 
 ## Table of components
@@ -130,15 +130,11 @@ In today's advancing world of manufacturing robot arm play's an important role i
   <img width="460" height="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5x55Lv0YcJ4LLiQaRoDJbPxv6kCu6umd-CnMG4tH3poWPAQSS">
 </p>
 
+
 2. https://www.gerotto.it/en/mini-robot-excavators/products/mining-gatto
-   
-
-
-
-<p align="center">
+   <p align="center">
   <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Mining%20Gatto%2002_Gallery.jpg?itok=35ekBrg0">
 </p>
-
 
 
 3.  https://www.gerotto.it/en/mini-robot-excavators/products/gatto-of-venice
@@ -148,26 +144,38 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 
 
-
 4. https://www.gerotto.it/en/mini-robot-excavators/products/dozer-rcv
 <p align="center">
   <img width="460" height="300" src="https://www.gerotto.it/sites/default/files/styles/max_650x650/public/2018-08/Dozer%20RC%2003_Gallery.jpg?itok=tTJd4ULj">
 </p>
                        
+
+
+
+
+
+
+
+
+
 ## References
 
-[1]:https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
+[1]https://spectrum.ieee.org/automaton/robotics/industrial-robots/eu-developing-robot-badgers-for-underground-excavation
 
-[2]:https://technology.nasa.gov/patent/KSC-TOPS-7 , https://www.youtube.com/watch?v=i9TaqhaKdYY
+[2]https://technology.nasa.gov/patent/KSC-TOPS-7  
 
-[3]:https://en.wikipedia.org/wiki/Mars_rover
+[3]https://www.youtube.com/watch?v=i9TaqhaKdYY
 
-[4]:https://www.popsci.com/article/technology/roboclam-digging-machine   , https://www.sciencedaily.com/releases/2014/04/140408213547.htm
+[4]https://en.wikipedia.org/wiki/Mars_rover
 
-[5]:https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
+[5]https://www.popsci.com/article/technology/roboclam-digging-machine
+ 
+[6]https://www.sciencedaily.com/releases/2014/04/140408213547.htm
 
-[6]:https://www.instructables.com/id/LittleArm-Big/
+[7]https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
 
-[7]:https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
+[8]https://www.instructables.com/id/LittleArm-Big/
 
-[8]:https://www.brokk.com/product/brokk-170/
+[9]https://www.instructables.com/id/Arduino-Robotic-Arm-Control-With-a-Potentiometer/
+
+[10]https://www.brokk.com/product/brokk-170/
