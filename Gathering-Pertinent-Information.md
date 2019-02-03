@@ -16,6 +16,7 @@ Some of the existing solutions to the given problem are mentioned below:
 <p align="center">
   <img width="460" height="300" src="https://badger-robotics.eu/badger/system/files/pictures/concept.png">
 </p>
+ Fig 1. Working of BADGER
 
 
 
@@ -28,6 +29,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 <p align="center">
   <img width="460" height="300" src="https://www.nasa.gov/images/content/721704main_RASSORhill-climbing226x.jpg">
 </p>
+ Fig 2. RASSOR 
 
  RASSOR is robot which has a unique design, it has counter rotating drums which store sample and it can be easily mobilized in any kind of terrain .Its design incorporates net-zero reaction force, thus allowing it to load, haul, and dump space regolith under extremely low gravity conditions with high reliability.[2]
 
@@ -37,6 +39,7 @@ This robot was designed to drill,manoeuvre, localise, map and navigate in the un
 <p align="center">
   <img width="460" height="300" src="https://mars.nasa.gov/system/news_items/main_images/8403_PIA04413.jpg">
 </p>
+ Fig 3. MARS Rover Bot
 
 
 A Mars rover is a motor vehicle that propeled itself across the surface of the planet Mars upon its arrival. It was built by  NASA at the time of their Mars mission.! 
