@@ -44,9 +44,19 @@ Client: Doddesh Maerbal
 
 ## Pair-Wise Comparison Chart[PCC]📝
 
-|Objectives  |Stability | easy to use|durability|portability| Total|
+|Objectives  |Stability | Easy to use|Durability|Portability| Total|
 |------------|:--------:|:----------:|:---------:|:---------:|:----|  
 |Stability   |********  |1           |1          |1          | 3   |
 |Easy to use |0   |****|1|1|2|
 |Durability|0|0|****|1|1|
 |Portability|0|0|0|****|0|
+
+## Ranking of Objectives
+
+1. Stability
+2. Easy to use
+3. Durability
+4. Portability
+
+## Problem Definition Version 1.1
+
