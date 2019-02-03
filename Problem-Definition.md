@@ -43,5 +43,10 @@ Client: Doddesh Maerbal
 |5.         |It should be should be able to transport sample effectively       | 
 
 ##Pair-Wise Comparison Chart[PCC]📝
-|Objectives  |Stability | easy to use|durability|portability|
-|------------|:|:|:|:|             
+
+|Objectives  |Stability | easy to use|durability|portability| Total|
+|------------|:--------:|:----------:|:---------:|:---------:|:----|  
+|Stability   |********  |1           |1          |1          | 3   |
+|Easy to use |0   |****|1|1|2|
+|Durability|0|0|****|1|1|
+|Portability|0|0|0|****|0|
