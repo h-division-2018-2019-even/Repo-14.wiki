@@ -23,7 +23,7 @@ Client: Doddesh Maerbal
 |11        | Will There be any light on the bot?       |                        |  
 |12        | Will it be able to work on any terrain?   |                        |
  
-##Observation after basic survey
+## Observation after basic survey
 
 | S.No     | Observation and Lit. survey                               |  Requirements               |
 | -------- |:--------------------------------------------------------: | --------------------------: |
@@ -32,7 +32,7 @@ Client: Doddesh Maerbal
 |  3       | As it will carry sample                                   | It should have large storage| 
 |  4       |  Material used to make Chassis of bot                     | Convenient and light weight | 
 
-##Client's objectives
+## Client's objectives
 
 |S.no       | objectives                     |
 |-----------|:-----------------------------: |
