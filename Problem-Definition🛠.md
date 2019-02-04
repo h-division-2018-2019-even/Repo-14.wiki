@@ -12,18 +12,19 @@ Client: Doddesh Marebal
 | -------- |-| ----------------------:|
 | 1        | Who will use the product?                 |     Objective          | 
 | 2        | Will it have any safety measures?         |                        |
-| 3        | Will it have belts and wheels?            |                        | 
-| 4        | Will it have wireless control?   |                        |  
-| 5        | Will it have camera?                      |                        | 
-| 6        | For how many hours should it work?        |     Constraint         |
-| 7        | What should the cost be?                  |                        |
-| 8        | What will be capacity to hold sample?     |                        |
-| 9        | What will be the size of the bot?         |                        |
-|10        |What will be its minimum efficiency?       |                         |
-|11        | Will it be able to cover long distances?  |      Function          | 
-|12        | Will There be any light on the bot?       |                        |  
-|13        | Will it be able to work on any terrain?   |                        |
-|14        |Will the robotic claw able to crush the rock?|                       |
+|3         |Will it be easy to use?                    |                        |
+| 4        | Will it have belts and wheels?            |                        | 
+| 5      | Will it have wireless control?   |                        |  
+| 6        | Will it have camera?                      |                        | 
+| 7        | For how many hours should it work?        |     Constraint         |
+| 8        | What should the cost be?                  |                        |
+| 9        | What will be capacity to hold sample?     |                        |
+| 10        | What will be the size of the bot?         |                        |
+|11       |What will be its minimum efficiency?       |                         |
+|12        | Will it be able to cover long distances?  |      Function          | 
+|13        | Will There be any light on the bot?       |                        |  
+|14        | Will it be able to work on any terrain?   |                        |
+|15        |Will the robotic claw able to crush the rock?|                       |
  
 ## Observation after basic survey📃
 
