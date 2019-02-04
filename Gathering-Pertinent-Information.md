@@ -124,7 +124,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 
 
-## Market Solution 
+## Market Solution💡
 
 1.   CMG GROUP
  XCMG walking excavator   http://trends.directindustry.com/xcmg/project-50713-169832.html
