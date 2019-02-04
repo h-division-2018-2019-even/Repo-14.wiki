@@ -1,8 +1,8 @@
 Need Statement: Excavation bot
  
-Designers: Aman Kumar(829),Akshat Bakliwal(857), Ankush Halbahavi(866),Anukool Gupta(867)
+Designers: Aman Kumar(829),Akshat Bakliwal(857), Ankush Halabhavi(866),Anukool Gupta(867)
  
-Client: Doddesh Maerbal
+Client: Doddesh Marebal
 
  User: ISRO
 
