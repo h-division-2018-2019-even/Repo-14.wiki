@@ -6,7 +6,7 @@ The action of excavating or digging something (generally ground).
 So with the advancement in science and technology, we are in search for new resources as the resources on our planet are limited. With this in mind scientist came up with ways to deal with this situation. They started sending unmanned machines in search for resources and analyzing the soil was the first step in finding more about the nature of soil so the concept of **Excavation Robot** came into picture. By getting a sample we can identify the type and quantity of minerals present in the soil and estimate the amount which might be present in high quantities. 
     
 
-# Existing solutions for given problem 
+# Existing solutions for given problem 🛠
 
 Some of the existing solutions to the given problem are mentioned below: 
 
@@ -61,7 +61,7 @@ It was based on the Atlantic razor clam, which is known for its amazing digging 
 
 
 
-# DIY Projects
+# DIY Projects⚙
 
 
 
@@ -103,7 +103,9 @@ In today's advancing world of manufacturing robot arm play's an important role i
 <p align="center"><img src="https://www.brokk.com/uploads/2018/03/brokk110_product_hero.jpg"></p>
 
 
-## Table of components
+## Table of components📝
+
+
 
 
 |S.No | Components   | Type         |  Mechanism                                 | Links    |                                                                                   
@@ -122,7 +124,7 @@ In today's advancing world of manufacturing robot arm play's an important role i
 
 
 
-## Market Solution
+## Market Solution 
 
 1.   CMG GROUP
  XCMG walking excavator   http://trends.directindustry.com/xcmg/project-50713-169832.html
