@@ -20,7 +20,7 @@ Client: Doddesh Marebal
 | 8        | What should the cost be?                  |                        |
 | 9        | What will be capacity to hold sample?     |                        |
 | 10        | What will be the size of the bot?         |                        |
-|11       |What will be its minimum efficiency?       |                         |
+|11       |What will be its        |                         |
 |12        | Will it be able to cover long distances?  |      Function          | 
 |13        | Will There be any light on the bot?       |                        |  
 |14        | Will it be able to work on any terrain?   |                        |
@@ -40,18 +40,18 @@ Client: Doddesh Marebal
 |S.no       | objectives                     |
 |-----------|:-----------------------------: |
 |1.         |The bot should be stable        |
-|2.         |The bot should be durable       |
+|2.         |The bot should be strong     |
 |3.         |It should be easy to use        |
 |4.         |It should be wireless controlled|
-|5.         |It should be should be able to transport sample effectively       | 
+|5.         |It should be portable      | 
 
 ## Pair-Wise Comparison Chart[PCC]📝
 
-|Objectives  |Stability | Easy to use|Durability|Portability| Total|
+|Objectives  |Stability | Easy to use|Strong|Portability| Total|
 |------------|:--------:|:----------:|:---------:|:---------:|:----|  
 |Stability   |********  |1           |1          |1          | 3   |
 |Easy to use |0   |****|1|1|2|
-|Durability|0|0|****|1|1|
+|Strong|0|0|****|1|1|
 |Portability|0|0|0|****|0|
 
 ## Ranking of Objectives🥇
@@ -60,7 +60,7 @@ Client: Doddesh Marebal
 
 2. Easy to use
 
-3. Durability
+3. Strong
 
 4. Portability
 
@@ -78,7 +78,7 @@ Client: Doddesh Marebal
 
 4.It should be able to carry about 200 grams of sample at a time.
 
-5.It should work with a minimum of 60% efficiency.
+
 
 ## Problem Definition Version 1.2👍
 
@@ -86,11 +86,11 @@ Client: Doddesh Marebal
 
 ## List of Functions📝
 
-1.It should be able travel long distances.
+1.It 
 
-2.It will be equipped with flashlights .
+2.It should be able to dig out the sample.
 
-3.It should be able to move on any terrain.
+3.It should be able to store the sample.
 
 4.It should be able to crush rock into smaller pieces.
 
