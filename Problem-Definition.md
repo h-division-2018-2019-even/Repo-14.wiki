@@ -73,7 +73,7 @@ Client: Doddesh Maerbal
 
 3.It should weight about 3.5 kg.
 
-4.It should be able to carry about 400 grams of sample at a time.
+4.It should be able to carry about 200 grams of sample at a time.
 
 ## Problem Definition Version 1.2
 
