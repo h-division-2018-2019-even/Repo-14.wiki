@@ -19,11 +19,11 @@ Client: Doddesh Marebal
 | 7        | What should the cost be?                  |                        |
 | 8        | What will be capacity to hold sample?     |                        |
 | 9        | What will be the size of the bot?         |                        |
-|10        |what will be its minimum efficiency?       |                         |
+|10        |What will be its minimum efficiency?       |                         |
 |11        | Will it be able to cover long distances?  |      Function          | 
 |12        | Will There be any light on the bot?       |                        |  
 |13        | Will it be able to work on any terrain?   |                        |
-|14        |will the robotic claw able to crush the rock?|                       |
+|14        |Will the robotic claw able to crush the rock?|                       |
  
 ## Observation after basic survey📃
 
