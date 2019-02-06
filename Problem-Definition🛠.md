@@ -52,7 +52,7 @@ Client: Doddesh Marebal
 |Stability   |********  |1           |1          |1          | 1  |4|
 |Easy to use |0   |****|1|1|1|3|
 |Wireless control|0|0|****|1|1|2|
-|Portability|0|0|0|****|0|1||1|
+|Portability|0|0|0|****|0|1|1|
 |Track and wheels|0|0|0|0|***|0|
 
 ## Ranking of Objectives🥇
