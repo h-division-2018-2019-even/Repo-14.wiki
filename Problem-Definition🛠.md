@@ -8,23 +8,23 @@ Client: Doddesh Marebal
 
 ## Questions🏸
  
-| S.No     | Questions                                 | It helps to establish  |
-| -------- |-| ----------------------:|
-| 1        | Who will use the product?                 |     Objective          | 
-| 2        | Will it have any safety measures?         |                        |
-|3         |Will it be easy to use?                    |                        |
-| 4        | Will it have belts and wheels?            |                        | 
-| 5      | Will it have wireless control?   |                        |  
-| 6        | Will it have camera?                      |                        | 
-| 7        | For how many hours should it work?        |     Constraint         |
-| 8        | What should the cost be?                  |                        |
-| 9        | What will be capacity to hold sample?     |                        |
+| S.No     | Questions  | Answers      | It helps to establish  |
+| -------- |-| ----------------------:|      |
+| 1        | Who will use the product?        | ISRO         |     Objective          | 
+| 2        | Will it have any safety measures?      | Yes. It will be having an automatic system which will turn off the machine automatically when there is overload while using it.   | Objective |
+|3         |Will it be easy to use?       |Yes.| Objective              |
+| 4        | Will it have belts and wheels?      | Yes.     | Objective  | 
+| 5      | Will it have wireless control? | Yes. It will be operated by the remote controller.| Objective  |  
+| 6        | Will it have            |                        | 
+| 7        | For how many hours should it work?| At least 2 Hours. |     Constraint         |
+| 8        | What should the cost be?                  | Approximately Rs.4000 | Constraint |
+| 9        | What will be capacity to hold sample?    | It must hold sample up to 200 grams. | Constraints   |
 | 10        | What will be the size of the bot?         |                        |
 |11       |What will be its        |                         |
-|12        | Will it be able to store the sample?  |      Function          | 
-|13        | Will it be able to dig out sample?       |                        |  
-|14        | Will it be able to work on an?   |                        |
-|15        |Will the robotic claw able to crush the rock?|                       |
+|12        | Will it be able to store the sample?  |  Yes.   | Function          | 
+|13        | Will it be able to dig out sample?       | Yes.  |Function|  
+|14        | Will it be able to work on an?   |  Able to work on any terrain. |Function |
+|15        |Will the robotic claw able to crush the rock?|   Yes.  | Function   |
  
 ## Observation after basic survey📃
 
