@@ -47,12 +47,13 @@ Client: Doddesh Marebal
 
 ## Pair-Wise Comparison Chart[PCC]📝
 
-|Objectives  |Stability | Easy to use|wireless control|Portability| Total|
-|------------|:--------:|:----------:|:---------:|:---------:|:----|  
-|stability   |********  |1           |1          |1          | 3   |
-|Easy to use |0   |****|1|1|2|
-|Wireless control|0|0|****|1|1|
-|Portability|0|0|0|****|0|
+|Objectives  |Stability | Easy to use|wireless control|Portability|Track and wheels|Total|
+|------------|:--------:|:----------:|:---------:|:---------:|:----|:------|  
+|Stability   |********  |1           |1          |1          | 1  |4|
+|Easy to use |0   |****|1|1|1|3|
+|Wireless control|0|0|****|1|1|2|
+|Portability|0|0|0|****|0|1||1|
+|Track and wheels|0|0|0|0|***|0|
 
 ## Ranking of Objectives🥇
 
