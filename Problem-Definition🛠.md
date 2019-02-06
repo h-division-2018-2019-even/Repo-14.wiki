@@ -69,7 +69,7 @@ Client: Doddesh Marebal
 
 ## Problem Definition Version 1.1👍
 
-### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,   portable, easy to control wirelessly  and should be able to transfer sample effectively.
+### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use, should have wireless control , should be portable and should have track and wheels.
 
 ## List of constraints:📝
 
@@ -85,7 +85,7 @@ Client: Doddesh Marebal
 
 ## Problem Definition Version 1.2👍
 
-###  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should be  portable and be able to transfer sample effectively.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg and be able to carry about 200 grams of sample.
+###  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have  wireless control ,should be portable and should have track and wheels.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg and be able to carry about 200 grams of sample.
 
 ## List of Functions📝
 
@@ -99,7 +99,7 @@ Client: Doddesh Marebal
 
 ## Problem Definition Version 1.3👍
 
-### ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should be highly portable and s transfer sample effectively.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg ,should be able to carry about 200 grams of sample at a time .It will be able to dig out sample,  will be able to store sample , should be able to move on detect moisture content in sample and be able to crush rock into smaller pieces.
+### ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have wireless control,should be portable and should have tracks and wheels.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg ,should be able to carry about 200 grams of sample at a time .It will be able to dig out sample,  will be able to store sample , should be able to move on detect moisture content in sample and be able to crush rock into smaller pieces.
  
 
 
