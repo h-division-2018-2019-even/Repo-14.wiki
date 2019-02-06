@@ -64,9 +64,11 @@ Client: Doddesh Marebal
 
 4. Portability
 
+5. Track and wheels
+
 ## Problem Definition Version 1.1👍
 
-### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should be  portable, be able to contrlled wireleslly  and should be able to transfer sample effectively.
+### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,   portable, easy to control wirelessly  and should be able to transfer sample effectively.
 
 ## List of constraints:📝
 
