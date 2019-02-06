@@ -21,9 +21,9 @@ Client: Doddesh Marebal
 | 9        | What will be capacity to hold sample?     |                        |
 | 10        | What will be the size of the bot?         |                        |
 |11       |What will be its        |                         |
-|12        | Will it be able to cover long distances?  |      Function          | 
-|13        | Will There be any light on the bot?       |                        |  
-|14        | Will it be able to work on any terrain?   |                        |
+|12        | Will it be able to store the sample?  |      Function          | 
+|13        | Will it be able to dig out sample?       |                        |  
+|14        | Will it be able to work on an?   |                        |
 |15        |Will the robotic claw able to crush the rock?|                       |
  
 ## Observation after basic survey📃
