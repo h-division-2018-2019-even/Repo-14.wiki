@@ -48,10 +48,10 @@ Client: Doddesh Marebal
 
 |Objectives  |Stability | Easy to use|wireless control|Portability|Total|
 |------------|:--------:|:----------:|:---------:|:---------:|:----|:------|  
-|Stability   |********  |1           |1          |1          | 1  |4|
-|Easy to use |0   |****|1|1|1|3|
-|Wireless control|0|0|****|1|1|2|
-|Portability|0|0|0|****|1|1|
+|Stability   |********  |1           |1          |1           |4|
+|Easy to use |0   |****|1|1|3|
+|Wireless control|0|0|****|1|2|
+|Portability|0|0|0|****|1|
 
 ## Ranking of Objectives🥇
 
