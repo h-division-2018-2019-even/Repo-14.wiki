@@ -13,17 +13,18 @@ Client: Doddesh Marebal
 | 1        | Who will use the product?        | ISRO         |     Objective          | 
 | 2        | Will it be portable      |  Yes it will be portable.   | Objective |
 |3         |Will it be easy to use?       |Yes.It will have a user friendly interface with easy to understand controls| Objective              |
-| 4        | Will it have belts and wheels?      | Yes. It provides better traction and makes it easy to control     | Objective  | 
+| 4        | Where will the bot be used      | It will be used on earth surface. | Objective  | 
 | 5      | Will it have wireless control? | Yes. It will be operated by the remote controller via bluetooth module.| Objective  |
 |  6 | Will it be stable | Yes it will travel on uneven surface.|  objective     |
 | 7        | For how many hours should it work?| At least 2 Hours. |     Constraint         |
 | 8        | What should the cost be?                  | Approximately Rs.4000 | Constraint |
 | 9        | What will be capacity to hold sample?    | It must hold sample up to 200 grams. | Constraint  |
-|10       | What will the weight of the bot be? | It must weigh about 3 to 4 kgs | Constraint |               
+|10       | What will the weight of the bot be? | It must weigh about 3 to 4 kgs | Constraint |
+|11      | What will be the size f the bot?  | 30 x 20 x 20 (cm) | Constraint |              
 |11        | Will it be able to store the sample?  |  Yes.   | Function          | 
 |12        | Will it be able to dig out sample?       | Yes.  |Function|  
 |13        | Will it be able to sense moisture content in sample   |  It will be able to detect it using moisture sensor. |Function |
-|14        |Will the robotic claw able to crush the rock?|   Yes.  | Function   |
+|14        |Will the robot be able to detect obstacles ?|   Yes.  | Function   |
  
 ## Observation after basic survey📃
 
@@ -31,9 +32,8 @@ Client: Doddesh Marebal
 | -------- |:--------------------------------------------------------: | --------------------------: |
 |  1       |Will it have any safety measures                           | It will be able to withstand shock|
 |  2       | Will it be easy to use?                          | A user friendly interface will be provided| 
-|  3       |  Will it have belt and wheels?             | Yes to have traction on any kind of surface  | 
-|  4       | Could it be controlled wirelessly?         | Yes it will be help in easy controlling of the bot|
-|  5       | Will it be stable?                         | Yes it will be able to travel on uneven surface | 
+|  3       | Could it be controlled wirelessly?         | Yes it will be help in easy controlling of the bot|
+|  4       | Will it be stable?                         | Yes it will be able to travel on uneven surface | 
 ## Client's objectives🏸
 
 |S.no       | objectives                     |
@@ -47,11 +47,11 @@ Client: Doddesh Marebal
 ## Pair-Wise Comparison Chart[PCC]📝
 
 |Objectives  |Stability | Easy to use|wireless control|Portability|Total|
-|------------|:--------:|:----------:|:---------:|:---------:|:----|:------|  
-|Stability   |********  |1           |1          |1           |4|
-|Easy to use |0   |****|1|1|3|
-|Wireless control|0|0|****|1|2|
-|Portability|0|0|0|****|1|
+|------------|:--------:|:----------:|:---------:|:---------:|:------|  
+|Stability   |********  |1           |1          |1           |3|
+|Easy to use |0   |****|1|1|2|
+|Wireless control|0|0|****|1|1|
+|Portability|0|0|0|****|0|
 
 ## Ranking of Objectives🥇
 
@@ -65,7 +65,7 @@ Client: Doddesh Marebal
 
 ## Problem Definition Version 1.1👍
 
-### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use, should have wireless control , should be portable and should have track and wheels.
+### ISRO in its Chandrayaan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability, be easy to use,have wireless control and be portable.
 
 ## List of constraints:📝
 
@@ -77,12 +77,12 @@ Client: Doddesh Marebal
 
 4.It should be able to carry about 200 grams of sample at a time.
 
-5.Its dimensions should be about length=30 breadth=10 depth=10 cms.
+5.Its dimensions should be about length=30 breadth=20 depth= 20 cm.
 
 
 ## Problem Definition Version 1.2👍
 
-###  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have  wireless control ,should be portable and should have track and wheels.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg and be able to carry about 200 grams of sample.
+###  ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability, be easy to use, have  wireless control and be portable.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg , be able to carry about 200 grams of sample and its dimensions will be length=30,breadth=20 and depth=20 cm.
 
 ## List of Functions📝
 
@@ -92,11 +92,11 @@ Client: Doddesh Marebal
 
 3.It should be able to store the sample.
 
-4.It should be able to sense danger i.e. hole or rock so it can change its path and dig only plane ground.
+4.It should be able to detect any obstacles in its path.
 
 ## Problem Definition Version 1.3👍
 
-### ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,it should be easy to use,should have wireless control,should be portable and should have tracks and wheels.It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg ,should be able to carry about 200 grams of sample at a time .It will be able to dig out sample,  will be able to store sample , should be able to move on detect moisture content in sample and be able to sense danger i.e hole or rocks.
+### ISRO in its Chandrayan Project is willing to have an autonomous excavation bot which can be useful in collecting sample (mud, sand or gravel) for scientific study. The bot should have maximum stability,be easy to use,have wireless control and be portable..It should not cost more than Rs.4000 ,should work about 2 hours when fully charged,it should weight about 3.5 kg ,should be able to carry about 200 grams of sample at a time and its dimensions will be length=30,breadth=20,height=20 cm .It will be able to dig out sample,  will be able to store sample , will be able to  detect moisture content in sample and be able to detect any obstacles in its path.
  
 
 
