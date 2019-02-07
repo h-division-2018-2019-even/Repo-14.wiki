@@ -76,7 +76,8 @@ Client: Doddesh Marebal
 3.It's mass have to be about 3.5 kg.
 
 4.It should be able to carry about 200 grams of sample at a time.
-5.Its dimensions are nearly about 30*10*10 cms.
+
+5.Its dimensions are nearly about length=30 breadth=10 depth=10 cms.
 
 
 ## Problem Definition Version 1.2👍
