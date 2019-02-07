@@ -77,7 +77,7 @@ Client: Doddesh Marebal
 
 4.It should be able to carry about 200 grams of sample at a time.
 
-5.Its dimensions are nearly about length=30 breadth=10 depth=10 cms.
+5.Its dimensions should be about length=30 breadth=10 depth=10 cms.
 
 
 ## Problem Definition Version 1.2👍
