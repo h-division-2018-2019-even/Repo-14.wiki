@@ -21,8 +21,16 @@
 
 1. Bot is switched on/off
 
-| S.No. |  User Action         |  Action Taken           |
-|-------|----------------------|-------------------------|
-|  1.   | Switch is pressed on | Circuit is completed    |
-|  2.   |        -             | Current starts flowing  |
-|       |        -             |
+| S.No. |  User Action          |  Action Executed        |
+|-------|-----------------------|-------------------------|
+|  1.   | Switch is pressed on  | Circuit is completed    |
+|       |        -              | Current starts flowing  |
+|   2.  | Switch is pressed off | Circuit is broken       |
+|       |         -             | Current stops flowing   |
+
+
+2.  Mobility
+
+| S.No. |  User Action          |   Action  Executed      |
+|-------|-----------------------|-------------------------|
+|
