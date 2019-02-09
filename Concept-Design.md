@@ -15,4 +15,4 @@
 
 4. Moisture detection
 
-5.   
+5. Obstacles detection 
