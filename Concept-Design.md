@@ -45,4 +45,8 @@
 |  2.   | Commands to store sample    | Excavated sample is stored  |
 
 
-4. 
+4. Moisture Detection 
+
+| S.No. |       User Action           |  Action Executed       |
+|-------|-----------------------------|------------------------|
+|       |
