@@ -57,6 +57,7 @@
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 | Movement  |![](https://www.salestrailers.com.au/wp-content/uploads/2013/04/10inch_trailer_wheel_tyre.jpg)|![](http://www.crawlertracksystem.com/wp-content/uploads/2014/09/Crawler-Track1.png) |  |
+|  Digging  |![](http://www.lameter.it/lameter/wp-content/uploads/2015/10/EXTRA-heavy-duty-bucket.79-600x450.jpg)| ![](http://www.empirebucket.com/images/grapple-400.jpg) |    |  
                         
 
 
