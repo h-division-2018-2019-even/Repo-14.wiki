@@ -57,7 +57,9 @@
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 | Movement  |![](https://www.salestrailers.com.au/wp-content/uploads/2013/04/10inch_trailer_wheel_tyre.jpg)|![](http://www.crawlertracksystem.com/wp-content/uploads/2014/09/Crawler-Track1.png) |  |
-|  Digging and collecting sample |![](http://www.lameter.it/lameter/wp-content/uploads/2015/10/EXTRA-heavy-duty-bucket.79-600x450.jpg)| ![](http://www.empirebucket.com/images/grapple-400.jpg) |    |  
+|  Digging and collecting sample |![](http://www.lameter.it/lameter/wp-content/uploads/2015/10/EXTRA-heavy-duty-bucket.79-600x450.jpg)| ![](http://www.empirebucket.com/images/grapple-400.jpg) |    | 
+| Storage|         |           |         |
+| Connectivity|![](https://www.dhresource.com/webp/m/0x0s/f2-albu-g5-M01-1F-CD-rBVaJFif0o6AdMpYAAD1sD2_vGw284.jpg/free-mini-802-11n-g-b-150mbps-usb-wifi-wireless.jpg) |![](http://www.electronicwings.com/public/images/user_images/images/Arduino/Bluetooth/1_HC-05_Bluetooth_Module.jpg) |   |
                         
 
 
