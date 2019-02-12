@@ -59,6 +59,6 @@
 |Storage|         |           |         |
 |Connectivity|![](https://www.dhresource.com/webp/m/0x0s/f2-albu-g5-M01-1F-CD-rBVaJFif0o6AdMpYAAD1sD2_vGw284.jpg/free-mini-802-11n-g-b-150mbps-usb-wifi-wireless.jpg) |![](http://www.electronicwings.com/public/images/user_images/images/Arduino/Bluetooth/1_HC-05_Bluetooth_Module.jpg) |   |
 |Obstacle detection|![](https://3.bp.blogspot.com/-lsoo2fWn52k/VxXAMa7CxwI/AAAAAAAAA-w/Mr5yJg-Sxc4IueMcpcC9Rwne59ZfGB-ZQCK4B/s320/IR%2BProximity%2BSensor.jpg)|![](https://www.sparkpcb.com/images/watermarked/1/detailed/2/TCRT5000_Obstacle_Sensor-1.jpg)|![](https://diygeeks.org/wp-content/uploads/2016/08/ir-sensor.jpg)|
-                        
-
+|Moisture detection|![](http://www.hobbyandyou.com/content/images/thumbs/0002152_soil-moisture-sensor-soil-humidity-sensor-water-sensor-soil-hygrometer-detection-module-for-arduino.jpeg) Moisture sensor| ![](https://images-na.ssl-images-amazon.com/images/I/41cHwEs5deL.jpg) Capacitive Moisture sensor|
+  
 
