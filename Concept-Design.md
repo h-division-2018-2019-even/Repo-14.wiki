@@ -1,10 +1,7 @@
 ## Black Box Representation
 
 
-![screenshot 4](https://user-images.githubusercontent.com/46970618/52618828-e829cf80-2ec5-11e9-8b74-9342e58c8bf0.png)
-
-
-
+![screenshot 5](https://user-images.githubusercontent.com/46970618/52618967-5b334600-2ec6-11e9-9456-2f1efe1c7b20.png)
 
 ## List Of main functions of a system 
  
