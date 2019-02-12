@@ -55,7 +55,7 @@
 | Functions | Means 1 | Means 2 | Means 3 |
 |-----------|---------|---------|---------|
 |Movement|![screenshot 9](https://user-images.githubusercontent.com/46970618/52619570-02fd4380-2ec8-11e9-9be4-7bcb19466984.png) Tyre |![](http://www.crawlertracksystem.com/wp-content/uploads/2014/09/Crawler-Track1.png) Track|  |
-|Digging and collecting sample|![screenshot 7](https://user-images.githubusercontent.com/46970618/52619207-16f47580-2ec7-11e9-9ff6-410d2198b903.png) Excavating Bucket| ![](http://www.empirebucket.com/images/grapple-400.jpg) Grappler |    | 
+|Digging sample|![screenshot 7](https://user-images.githubusercontent.com/46970618/52619207-16f47580-2ec7-11e9-9ff6-410d2198b903.png) Excavating Bucket| ![](http://www.empirebucket.com/images/grapple-400.jpg) Grappler |    | 
 |Storage|         |           |         |
 |Connectivity|![](https://www.dhresource.com/webp/m/0x0s/f2-albu-g5-M01-1F-CD-rBVaJFif0o6AdMpYAAD1sD2_vGw284.jpg/free-mini-802-11n-g-b-150mbps-usb-wifi-wireless.jpg) |![](http://www.electronicwings.com/public/images/user_images/images/Arduino/Bluetooth/1_HC-05_Bluetooth_Module.jpg) |   |
 |Obstacle detection|![](https://3.bp.blogspot.com/-lsoo2fWn52k/VxXAMa7CxwI/AAAAAAAAA-w/Mr5yJg-Sxc4IueMcpcC9Rwne59ZfGB-ZQCK4B/s320/IR%2BProximity%2BSensor.jpg)|![](https://www.sparkpcb.com/images/watermarked/1/detailed/2/TCRT5000_Obstacle_Sensor-1.jpg)|![](https://diygeeks.org/wp-content/uploads/2016/08/ir-sensor.jpg)|
