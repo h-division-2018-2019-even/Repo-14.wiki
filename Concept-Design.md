@@ -51,6 +51,9 @@
 |  1.   |Commands the bot to start detecting moisture| The bot starts to detect moisture|
 
 
+## Glass Box
+
+
 ## Morphological Chart
 
 | Functions | Means 1 | Means 2 | Means 3 | Means 4 |
