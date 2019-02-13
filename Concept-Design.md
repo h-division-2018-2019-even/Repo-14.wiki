@@ -13,6 +13,10 @@
 
 4. Obstacles detection
 
+
+
+__
+
 ## User Interaction- System Behavior table
 
 1. Bot is switched on/off
