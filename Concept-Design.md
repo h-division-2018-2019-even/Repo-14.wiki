@@ -13,9 +13,9 @@
 
 4. Obstacles detection
 
+## FUNCTION TREE
 
-
-__![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(4).png)
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(4).png)
 
 ## User Interaction- System Behavior table
 
