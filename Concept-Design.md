@@ -15,8 +15,7 @@
 
 ## FUNCTION TREE
 
-![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(4).png)
-
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(6).png)_
 ## User Interaction- System Behavior table
 
 1. Bot is switched on/off
