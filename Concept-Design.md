@@ -9,9 +9,11 @@
 
 2. Storage of sample.
 
-3. Moisture detection
+3. Wireless Interface.
 
-4. Obstacles detection
+4. Moisture detection
+
+5. Obstacles detection
 
 ## FUNCTION TREE
 
