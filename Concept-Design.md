@@ -77,5 +77,11 @@
    ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/IMG_20190214_140038.jpg)
 
 2.Concept 2
+    
+   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/IMG_20190214_142758.jpg)
+
+3.Concept 3
+
+   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/IMG_20190214_141142.jpg)
   
 
