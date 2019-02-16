@@ -38,9 +38,9 @@ Client: Doddesh Marebal
 
 |S.no       | objectives                     |
 |-----------|:-----------------------------: |
-|1.         |Bot should be  stable    |
+|1.         |Bot should be able to dig sample     |
 |2.         |It should be portable        |
-|3.         |It should be wireless controls|
+|3.         |It should be able to collect sample|
 |4.        | It should be easy to use      |
 
 
