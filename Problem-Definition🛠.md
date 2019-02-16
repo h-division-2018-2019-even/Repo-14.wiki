@@ -57,9 +57,9 @@ Client: Doddesh Marebal
 
 1. Excavating Capability
 
-2. Easy to use
+2. Storing of sample
 
-3. Storing of sample
+3. Easy to use
 
 4. Portability
 
