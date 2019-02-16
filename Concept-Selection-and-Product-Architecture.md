@@ -1,21 +1,21 @@
 ## Prioritized Objectives
 
-1.
+1. Digging of Sample
 
-2.
+2. Moisture detection
 
-3. 
+3. Storing of Sample
 
-4.
+4.  Obstacle detection
 
 ## Weightage Table
 
 | S.No | Objective     | Wieghtage      |  
 |------|---------------|----------------|
-|      |               |                |
-|      |               |                |
-|      |               |                |
-|      |               |                |
+|  1   |               |                |
+|  2   |               |                |
+|  3   |               |                |
+|  4   |               |                |
 
 
 
