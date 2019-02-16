@@ -9,16 +9,16 @@
 
 2. Storage of sample.
 
-3. Wireless Interface.
+3. Moisture detection
 
-4. Moisture detection
+4. Obstacles detection
 
-5. Obstacles detection
 
 ## FUNCTION TREE
 
 ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(6).png)_
 ## User Interaction- System Behavior table
+
 
 1. Bot is switched on/off
 
