@@ -2,20 +2,20 @@
 
 1. Digging of Sample
 
-2. Moisture detection
+2. Storing of Sample
 
-3. Storing of Sample
+3. Easy to use
 
-4.  Obstacle detection
+4.  Portability
 
 ## Weightage Table
 
 | S.No | Objective     | Wieghtage      |  
 |------|---------------|----------------|
-|  1   |               |                |
-|  2   |               |                |
-|  3   |               |                |
-|  4   |               |                |
+|  1   |  Digging      |       9         |
+|  2   |  Storing      |       7         |
+|  3   |  Easy to use  |       6         |
+|  4   | Portability   |        4        |
 
 
 
@@ -23,11 +23,11 @@
 
 |  Objectives   |   Design 1  |  Design 2  | Design 3   |  Design 4  |
 |---------------|-------------|------------|-------------|-----------|
-|       |             |            |             |           |
-|        |             |            |             |           |
-|         |             |            |             |           |
-|         |             |            |             |           |
-|        |             |            |             |           |
-|         |             |            |             |           |
-|         |             |            |             |           |
-|         |             |            |             |           |
+|  Digging      |             |            |             |           |
+|  Storing      |            0 |            |             |           |
+|  Easy to use  |             |            |             |           |
+|  Portable     |             |            |             |           |
+|  +Score       |             |            |             |           |
+|  -Score       |             |            |             |           |
+| Total Score   |             |            |             |           |
+|               |             |            |             |           |
