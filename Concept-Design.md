@@ -55,7 +55,7 @@
 
 ## Glass Box
 
-![glass box](https://user-images.githubusercontent.com/46970618/52772342-425d9880-305e-11e9-8563-0f76e85c591d.png)
+![screenshot 12](https://user-images.githubusercontent.com/46970618/52898581-a373a080-3205-11e9-95be-2410f2de3031.png)
 
 
 ## Morphological Chart
