@@ -70,7 +70,9 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 ## Functional Tree Vs Component Hierarchy
 
 
-# Functional Tree
+### Functional Tree
+
+   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(8).png)
 
 
 
