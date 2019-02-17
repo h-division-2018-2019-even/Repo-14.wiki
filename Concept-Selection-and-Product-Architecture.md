@@ -23,41 +23,37 @@
 
 |  Objectives   |   Weightage |Design 1  |  Design 2  | Design 3   |  Design 4  |
 |---------------|-------------|------------|------------|-------------|-----------|
-|  Digging      |       9      |            |             | datum          |           |
-|  Storing      |       7     |           |             |  datum         |           |
-|  Easy to use  |        6    |            |             |    datum       |            |
-|  Portable     |        4     |            |             |     datum      |            |
-|  +Score       |             |            |             |     datum      |           |
-|  -Score       |             |            |             |     datum      |           |
-| Total Score   |             |            |             |     datum      |            |
-|               |             |            |             |      datum     |           |
+|  Digging      |       9      |      ++      |    +         | datum          |    0       |
+|  Storing      |       7     |      ++     |       +      |  datum         |    -       |
+|  Easy to use  |        6    |     +       |      ++       |    datum       |     -       |
+|  Portable     |        4     |   ++         |     0        |     datum      |     +       |
+|  +Score       |             |      7      |       4      |     datum      |      1     |
+|  -Score       |             |      0      |      0       |     datum      |     2      |
+| Total Score   |             |     42       |      22       |     datum      |      -9      |
+
 
 # SELECTED DESIGN
 
 
-
+The selected design is concept design number 1.
 
 
 ## Justification
 
 |Design no.|Objectives|Score Given|Justification|
 |----------|---------|------------|-------------|
-|1.        |Digging  |            |             |
-|          | Storing |            |             |
-|          |Easy to use |         |             |
-|          |Portability |         |             |
-|2.        |Digging  |            |             |
-|          |Storing  |            |            |
-|          |Easy to use|          |             |
-|          |Portability|          |            |
-|3.        |Digging   |          |             |
-|          |Storing   |           |            |
-|          |Easy to use|          |            |
-|          |Portability|          |            |
-|4.        |Digging    |          |            |
-|          |Storing    |          |           |
-|          |Easy to use|          |           |
-|          |Portability|          |           |
+|1.        |Digging  |      ++      |   this concept has more capability than datum as it can dig more precisely and does not cause any problem to terrain where the bot is standing          |
+|          | Storing |      ++      |   Storing is easy but in datum it collects falling sample which is not very effective          |
+|          |Easy to use |    +    |   user interface is same but extra functions need to be added for this concept          |
+|          |Portability |    +     |   track helps in easy scaling of any given terrain          |
+|2.        |Digging  |            |   Can dig out sample easily         |
+|          |Storing  |            |    The bucket acts as storage reducing the need of storage conatiner        |
+|          |Easy to use|          |    Attention only be needed to make sure that there is not much tension on rack and pinion         |
+|          |Portability|          |  Wheels allow for easy movement but restricts the movement of bot on uneven terrain |         
+|4.        |Digging    |    0      |      The claw helps in excavating but small sample size  really limits the digging ability     |
+|          |Storing    |     -     |  as the claw is not so effective sample on the way might be lost      |
+|          |Easy to use|     -     |   Not easy to use because the claw requires very precise instructions for proper functioning.        |
+|          |Portability|     +     |   Cylinders help in easy movement.        |
 
 
 
