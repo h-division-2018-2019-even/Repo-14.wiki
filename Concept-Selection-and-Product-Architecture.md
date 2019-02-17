@@ -61,6 +61,7 @@ The selected design is concept design number 1.
 ## CLUSTERING OF SUB-FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX/FUNCTIONAL TREE
 
 
+![modifed glass box](https://user-images.githubusercontent.com/46970618/52916753-92ac5300-3309-11e9-8693-eef3818dd060.png)
 
 
 
@@ -68,9 +69,10 @@ The selected design is concept design number 1.
 
 | S.No. | Name of the subsystem  |
 |-------|------------------------|
-|    1   |  Obstacle detection                      |
-|    2   |    Digging sample                    |
-|    3    |    Storing sample                   |
-|  4 |   Moisture detection  |
+|    1   |  Command Interface                      |
+|    2   |    Obstacle detection        |
+|    3    |    Digging                    |
+|  4 |   Storing   |
+|  5  |         Moisture detection                   |
 
 
