@@ -11,7 +11,8 @@
 
 3. Moisture detection
 
-4. Obstacles detection
+4. detection of obstacles.
+
 
 
 ## FUNCTION TREE
