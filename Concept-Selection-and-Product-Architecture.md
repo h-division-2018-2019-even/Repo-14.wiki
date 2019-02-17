@@ -73,6 +73,17 @@ The selected design is concept design number 1.
 |    2   |    Obstacle detection        |
 |    3    |    Digging                    |
 |  4 |   Storing   |
-|  5  |         Moisture detection                   |
+|  5  |         Moisture detection       |
+
+## Interaction Between the Subsystem
+
+Command Interface
+
+| Command Interface |     | Obstacle Detection | Digging | Storing | Moisture Detection |
+|----------------|----------|-------|--------|---------|----------|
+|                |  Material |    0 |  0  |  1 |  1 |    |
+|                |  Data   |   1  |   1 | 1  | 1|
+|                |  Energy |   1   |  1  | 1 | 1 |
+|                | Spatial |  0 | 0| 0 | 0|
 
 
