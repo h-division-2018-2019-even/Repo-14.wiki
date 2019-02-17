@@ -72,12 +72,12 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 
 ### Functional Tree
 
-   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(8).png)
+   <p align="center"><img src="https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(8).png"></p>
 
 
 ### Component Hierarchy
 
-   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(10).png)
+   <p align="center"><img src="https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(10).png"></p>
 
 
 
