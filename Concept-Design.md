@@ -72,19 +72,18 @@
 
 ## CONCEPT DESIGN
 
-1.Concept 1
-   
+1) Concept 1
+![img_20190217_183541](https://user-images.githubusercontent.com/46970618/52913531-0f790600-32e5-11e9-91b7-76015107815b.jpg)   
    
 
-2.Concept 2
+2) Concept 2
     
-  
+ ![img_20190217_183620](https://user-images.githubusercontent.com/46970618/52913559-3cc5b400-32e5-11e9-9b47-b5c04e3cc60c.jpg) 
 
-3.Concept 3
+3) Concept 3
+![img_20190217_183642](https://user-images.githubusercontent.com/46970618/52913572-5666fb80-32e5-11e9-820e-93c372704ca8.jpg)   
 
-   
-
-4.Concept 4
+4) Concept 4
 
    
   
