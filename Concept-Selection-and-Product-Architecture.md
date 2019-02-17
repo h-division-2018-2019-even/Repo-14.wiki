@@ -21,16 +21,16 @@
 
 ## PUGH Chart📈
 
-|  Objectives   |   Design 1  |  Design 2  | Design 3   |  Design 4  |
-|---------------|-------------|------------|-------------|-----------|
-|  Digging      |             |            |             |           |
-|  Storing      |            0 |            |             |           |
-|  Easy to use  |             |            |             |           |
-|  Portable     |             |            |             |           |
-|  +Score       |             |            |             |           |
-|  -Score       |             |            |             |           |
-| Total Score   |             |            |             |           |
-|               |             |            |             |           |
+|  Objectives   |   Weightage |Design 1  |  Design 2  | Design 3   |  Design 4  |
+|---------------|-------------|------------|------------|-------------|-----------|
+|  Digging      |       9      |            |             | datum          |           |
+|  Storing      |       7     |           |             |  datum         |           |
+|  Easy to use  |        6    |            |             |    datum       |            |
+|  Portable     |        4     |            |             |     datum      |            |
+|  +Score       |             |            |             |     datum      |           |
+|  -Score       |             |            |             |     datum      |           |
+| Total Score   |             |            |             |     datum      |            |
+|               |             |            |             |      datum     |           |
 
 # SELECTED DESIGN
 
