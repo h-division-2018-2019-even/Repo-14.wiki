@@ -32,13 +32,9 @@
 | Total Score   |             |     42       |      22       |     datum      |      -9      |
 
 
-# SELECTED DESIGN
 
 
-The selected design is concept design number 1.
-
-
-## Justification
+## Justification for PUGH chart
 
 |Design no.|Objectives|Score Given|Justification|
 |----------|---------|------------|-------------|
@@ -55,5 +51,26 @@ The selected design is concept design number 1.
 |          |Easy to use|     -     |   Not easy to use because the claw requires very precise instructions for proper functioning.        |
 |          |Portability|     +     |   Cylinders help in easy movement.        |
 
+
+# SELECTED DESIGN
+
+
+The selected design is concept design number 1.
+
+
+## CLUSTERING OF SUB-FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX/FUNCTIONAL TREE
+
+
+
+
+
+## List of subsystems
+
+| S.No. | Name of the subsystem  |
+|-------|------------------------|
+|    1   |  Obstacle detection                      |
+|    2   |    Digging sample                    |
+|    3    |    Storing sample                   |
+|  4 |   Moisture detection  |
 
 
