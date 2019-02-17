@@ -34,7 +34,7 @@
 
 
 
-## Justification for PUGH chart
+## Justification for PUGH chart ⚖️
 
 |Design no.|Objectives|Score Given|Justification|
 |----------|---------|------------|-------------|
@@ -52,10 +52,11 @@
 |          |Portability|     +     |   Cylinders help in easy movement.        |
 
 
-# SELECTED DESIGN
+# SELECTED DESIGN 🏅
+
+As per the score of the PUGH Chart, the selected design is design no. 1
 
 
-The selected design is concept design number 1.
 
 
 ## CLUSTERING OF SUB-FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX/FUNCTIONAL TREE
