@@ -41,7 +41,23 @@
 ## Justification
 
 |Design no.|Objectives|Score Given|Justification|
-
+|----------|---------|------------|-------------|
+|1.        |Digging  |            |             |
+|          | Storing |            |             |
+|          |Easy to use |         |             |
+|          |Portability |         |             |
+|2.        |Digging  |            |             |
+|          |Storing  |            |            |
+|          |Easy to use|          |             |
+|          |Portability|          |            |
+|3.        |Digging   |          |             |
+|          |Storing   |           |            |
+|          |Easy to use|          |            |
+|          |Portability|          |            |
+|4.        |Digging    |          |            |
+|          |Storing    |          |           |
+|          |Easy to use|          |           |
+|          |Portability|          |           |
 
 
 
