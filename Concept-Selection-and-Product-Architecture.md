@@ -75,6 +75,11 @@ As per the score of the PUGH Chart, the selected design is design no. 1
    ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(8).png)
 
 
+### Component Hierarchy
+
+   ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/Screenshot%20(10).png)
+
+
 
 ## List of subsystems
 
