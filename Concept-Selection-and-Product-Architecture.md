@@ -81,9 +81,44 @@ Command Interface
 
 | Command Interface |     | Obstacle Detection | Digging | Storing | Moisture Detection |
 |----------------|----------|-------|--------|---------|----------|
-|                |  Material |    0 |  0  |  1 |  1 |    |
+|                |  Material |    0 |  0  |  1 |  1 |  0  |
 |                |  Data   |   1  |   1 | 1  | 1|
 |                |  Energy |   1   |  1  | 1 | 1 |
 |                | Spatial |  0 | 0| 0 | 0|
 
 
+
+
+| Obstacle Detection |     | Command Interface | Digging | Storing | Moisture Detection |
+|----------------|----------|-------|--------|---------|----------|
+|                |  Material |    0 |  0  |  0 |  0 |  0  |
+|                |  Data   |   1  |   0 | 0  | 0|
+|                |  Energy |   1   |  1  | 1 | 1 |
+|                | Spatial |  1 | 1 | 1 | 1 |
+
+
+
+
+| Digging |     | Command Interface | Obstacle Detection| Storing | Moisture Detection |
+|----------------|----------|-------|--------|---------|----------|
+|                |  Material |    0 |  0  |  1 |  0 |  0  |
+|                |  Data   |   1  |   0 | 1 | 0|
+|                |  Energy |   1   |  1  | 1 | 1 |
+|                | Spatial |  1 | 1 | 1 | 1 |
+
+
+| Storing |     | Command Interface | Obstacle Detection| Digging | Moisture Detection |
+|----------------|----------|-------|--------|---------|----------|
+|                |  Material |    0 |  0  |  1 |  0 |  0  |
+|                |  Data   |   1  |   0 | 1 | 0|
+|                |  Energy |   1   |  1  | 1 | 1 |
+|                | Spatial |  1 | 1 | 1 | 1 |
+
+
+
+| Moisture Detection |     | Command Interface | Obstacle Detection| Digging | Storing |
+|----------------|----------|-------|--------|---------|----------|
+|                |  Material |    0 |  0  |  1 |  0 |  0  |
+|                |  Data   |   1  |   0 | 1 | 0|
+|                |  Energy |   1   |  1  | 1 | 1 |
+|                | Spatial |  1 | 1 | 1 | 1 |
