@@ -66,6 +66,14 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 
 
 
+
+## Functional Tree Vs Component Hierarchy
+
+
+# Functional Tree
+
+
+
 ## List of subsystems
 
 | S.No. | Name of the subsystem  |
