@@ -100,7 +100,9 @@ Command Interface
 |                |  Material |    0 |  0  |  1 |  1 |  0  |
 |                |  Data   |   1  |   1 | 1  | 1|
 |                |  Energy |   1   |  1  | 1 | 1 |
-|                | Spatial |  0 | 0| 0 | 0|
+|                | Spatial |  1 | 1| 0 | 0|
+
+
 
 
 Obstacle Detection
