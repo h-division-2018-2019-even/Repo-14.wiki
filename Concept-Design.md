@@ -70,7 +70,7 @@
 |Storage| ![](https://5.imimg.com/data5/DW/FA/MY-33867983/plastic-crates-500x500.jpg) Single Compartment Storage       | ![](https://www.barproducts.com/media/catalog/product/cache/2/image/500x500/9df78eab33525d08d6e5fb8d27136e95/b/l/black-silicone-king-cube-ice-tray_1.jpg) Multi compartment storage |         |
 |Connectivity|![](https://www.dhresource.com/webp/m/0x0s/f2-albu-g5-M01-1F-CD-rBVaJFif0o6AdMpYAAD1sD2_vGw284.jpg/free-mini-802-11n-g-b-150mbps-usb-wifi-wireless.jpg) Wi Fi Module|![](http://www.electronicwings.com/public/images/user_images/images/Arduino/Bluetooth/1_HC-05_Bluetooth_Module.jpg) Bluetooth Module|   |
 |Obstacle detection|![](https://3.bp.blogspot.com/-lsoo2fWn52k/VxXAMa7CxwI/AAAAAAAAA-w/Mr5yJg-Sxc4IueMcpcC9Rwne59ZfGB-ZQCK4B/s320/IR%2BProximity%2BSensor.jpg) Proximity sensor|![](https://www.sparkpcb.com/images/watermarked/1/detailed/2/TCRT5000_Obstacle_Sensor-1.jpg) IR sensor|![](https://5.imimg.com/data5/AN/CW/MY-22955615/ultrasonic-sensor-module-hc-sr04-500x500.jpg)) Ultrasonic sensor| 
-|Moisture detection|![](http://www.hobbyandyou.com/content/images/thumbs/0002152_soil-moisture-sensor-soil-humidity-sensor-water-sensor-soil-hygrometer-detection-module-for-arduino.jpeg) Moisture sensor| ![](https://images-na.ssl-images-amazon.com/images/I/41cHwEs5deL.jpg) Capacitive Moisture sensor|
+|Moisture detection|![](http://www.hobbyandyou.com/content/images/thumbs/0002152_soil-moisture-sensor-soil-humidity-sensor-water-sensor-soil-hygrometer-detection-module-for-arduino.jpeg) Moisture sensor| ![](https://images-na.ssl-images-amazon.com/images/I/41cHwEs5deL.jpg) Capacitive Moisture sensor|![](https://qtxasset.com/files/sensorsmag/nodes/2001/840/photo3.jpg) Thermal Conductivity sensor |
 
 
 ## CONCEPT DESIGN
