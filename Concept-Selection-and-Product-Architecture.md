@@ -85,10 +85,10 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 
 | S.No. | Name of the subsystem  |
 |-------|------------------------|
-|    1   |  Command Interface                      |
-|    2   |    Obstacle detection        |
-|    3    |    Digging                    |
-|  4 |   Storing   |
+|    1   |  Command Interface    |
+|  2   |    Obstacle detection |
+|  3   |    Digging           |
+|  4     |   Storing   |
 |  5  |         Moisture detection       |
 
 ## Interaction Between the Subsystem
@@ -110,7 +110,7 @@ Command Interface -> Energy : Energy in the form electricity is required for it 
 
 Command Interface -> Digging and Storing (Material): Until user gives instructions the bot wont be able to perform its task.
 
-Command Interface -> 
+Command Interface -> Obstacle detection
 
 
 
