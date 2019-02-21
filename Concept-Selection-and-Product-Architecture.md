@@ -110,7 +110,7 @@ Command Interface -> Energy : Energy in the form electricity is required for it 
 
 Command Interface -> Digging and Storing (Material): Until user gives instructions the bot wont be able to perform its task.
 
-Command Interface -> Obstacle detection
+Command Interface -> Obstacle detecting sensor : This sensor does not work until and unless an obstacle came in it's way. 
 
 
 
