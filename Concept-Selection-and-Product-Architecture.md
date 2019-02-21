@@ -100,15 +100,6 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 |                |  Energy |   1   |  1  | 1 | 
 |                | Spatial |  1 | 1| 1 | 
 
-Command Interface -> Data : Data is passed from one subsystem to next for bot to perform a specific function
-
-
-Command Interface -> Energy : Energy in the form electricity is required for it to execute the commands given
-
-
-Command Interface -> Digging and Storing (Material): Until user gives instructions the bot wont be able to perform its task.
-
-Command Interface -> Obstacle detecting sensor : This sensor does not work until and unless an obstacle came in it's way. 
 
 
 
