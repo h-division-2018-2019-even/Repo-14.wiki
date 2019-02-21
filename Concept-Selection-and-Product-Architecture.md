@@ -93,51 +93,61 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 
 ## Interaction Between the Subsystem
 
-Command Interface
+### Command Interface
 
 | Command Interface |     | Obstacle Detection | Digging | Storing | Moisture Detection |
 |----------------|----------|-------|--------|---------|----------|
 |                |  Material |    0 |  0  |  1 |  1 |  0  |
 |                |  Data   |   1  |   1 | 1  | 1|
 |                |  Energy |   1   |  1  | 1 | 1 |
-|                | Spatial |  1 | 1| 0 | 0|
+|                | Spatial |  1 | 1| 1 | 0|
+
+Command Interface -> Data : Data is passed from one subsystem to next for bot to perform a specific function
+
+
+Command Interface -> Energy : Energy in the form electricity is required for it to execute the commands given
+
+
+Command Interface -> Digging and Storing (Material): Until user gives instructions the bot wont be able to perform its task.
+
+Command Interface -> 
 
 
 
 
-Obstacle Detection
+### Obstacle Detection
 
 | Obstacle Detection |     | Command Interface | Digging | Storing | Moisture Detection |
 |----------------|----------|-------|--------|---------|----------|
-|                |  Material |    0 |  0  |  0 |  0 |  0  |
-|                |  Data   |   1  |   0 | 0  | 0|
-|                |  Energy |   1   |  1  | 1 | 1 |
-|                | Spatial |  1 | 1 | 1 | 1 |
+|                |  Material |  0 |  0  |  0 |  0 |  0  |
+|                |  Data   |  1 |  0 | 0  | 0|
+|                |  Energy |  1 |  1  | 1 | 1 |
+|                | Spatial |  1 | 0 | 0 | 0 |
 
 
-Digging
+### Digging
 
 | Digging |     | Command Interface | Obstacle Detection| Storing | Moisture Detection |
 |----------------|----------|-------|--------|---------|----------|
-|                |  Material |    0 |  0  |  1 |  0 |  0  |
-|                |  Data   |   1  |   0 | 1 | 0|
-|                |  Energy |   1   |  1  | 1 | 1 |
-|                | Spatial |  1 | 1 | 1 | 1 |
+|                |  Material | 0 | 0 |  1 |  0 |  0  |
+|                |  Data   |  1 | 0 | 1 | 0|
+|                |  Energy | 1 | 1 | 1 | 1 |
+|                | Spatial | 1 | 1 | 1 | 1 |
 
-Storing
+### Storing
 
 | Storing |     | Command Interface | Obstacle Detection| Digging | Moisture Detection |
 |----------------|----------|-------|--------|---------|----------|
-|                |  Material |    0 |  0  |  1 |  0 |  0  |
-|                |  Data   |   1  |   0 | 1 | 0|
-|                |  Energy |   1   |  1  | 1 | 1 |
-|                | Spatial |  1 | 1 | 1 | 1 |
+|                |  Material | 0 | 0 |  1 |  0 |  0  |
+|                |  Data   | 1 | 0 | 1 | 0|
+|                |  Energy | 1 | 1 | 1 | 1 |
+|                | Spatial | 1 | 1 | 1 | 1 |
 
-Moisture Detection
+### Moisture Detection
 
 | Moisture Detection |     | Command Interface | Obstacle Detection| Digging | Storing |
 |----------------|----------|-------|--------|---------|----------|
-|                |  Material |    0 |  0  |  1 |  0 |  0  |
-|                |  Data   |   1  |   0 | 1 | 0|
-|                |  Energy |   1   |  1  | 1 | 1 |
+|                |  Material | 0| 0 | 1 | 0 |0 |
+|                |  Data   | 1 | 0 | 1 | 0|
+|                |  Energy | 1|  1| 1 | 1 |
 |                | Spatial |  1 | 1 | 1 | 1 |
