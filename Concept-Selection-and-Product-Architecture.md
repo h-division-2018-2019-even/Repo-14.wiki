@@ -113,6 +113,8 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 |                |  Energy |  1 |  1  | 1 | 
 |                | Spatial |  1 | 0 | 0 | 
 
+**Justification** :When the bot is moving it has no energy interaction with obstacle detection as it only senses and sends back message therefore data interaction is present. As the bot uses sensors to detect obstacle. Only when the user gets the message that there is no obstacle data interaction is involved. Energy to dig and store the soil/material therefore both energy and material interaction is involved. The user needs to give commands as to where and when to excavate so data interaction is also present. The material is collected in a storage which involves spatial interaction.
+
 
 ### Digging
 
