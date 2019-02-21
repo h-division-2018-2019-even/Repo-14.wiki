@@ -132,3 +132,8 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 |                |  Energy | 1 | 1 | 1 | 
 |                | Spatial | 1 | 1 | 1 | 
 
+Justification: **For storing**: When the bot is moving it needs energy to store the sample therefore both energy and sample interaction is involved.
+
+**For moisture detection**:When bot starts working our capacitive sensor turns on and starts detecting moisture content in soil sample. 
+
+
