@@ -62,8 +62,7 @@ As per the score of the PUGH Chart, the selected design is design no. 1
 ## CLUSTERING OF SUB-FUNCTION AND FUNCTIONS INTO SUBSYSTEM IN GLASS BOX/FUNCTIONAL TREE
 
 
-![modifed glass box](https://user-images.githubusercontent.com/46970618/52916753-92ac5300-3309-11e9-8693-eef3818dd060.png)
-
+![modifed glass box](https://user-images.githubusercontent.com/46970618/53163937-2e351080-35f5-11e9-99ff-2a62adfffa48.png)
 
 
 
