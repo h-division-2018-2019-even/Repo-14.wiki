@@ -38,15 +38,49 @@
 
 ## 3. Circuit Diagram
 
+![Screenshot (17)](https://user-images.githubusercontent.com/46970618/54338859-1a5f5600-4659-11e9-83c2-01c6f78199db.png)
 
-![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/12.png)
 
 
 ## 4. Bill of materials
 
 
 
-#
+#  Storage and moisture detection
+
+
+## 1. 3 D model
+
+
+
+## 2. Flowchart
+
+(i) Storage
+
+![Storage](https://user-images.githubusercontent.com/46970618/54338479-07985180-4658-11e9-9ac7-21de857f636a.jpg)
+
+(ii) Moisture sensing
+
+![M3](https://user-images.githubusercontent.com/46970618/54338433-e59ecf00-4657-11e9-82a9-a34709791e59.jpg)
+
+
+
+## 3. Circuit Diagram
+
+![Screenshot (18)](https://user-images.githubusercontent.com/46970618/54338564-40382b00-4658-11e9-9de7-1c64b8e1c5cb.png)
+
+
+
+## 4. Bill of materials
+
+
+
+
+
+
+## Final Circuit Design 
+
+![Screenshot (25)](https://user-images.githubusercontent.com/46970618/54339003-8cd03600-4659-11e9-9f78-ff049ac77c5c.png)
 
 
 
@@ -63,17 +97,4 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/33.png)
 
