@@ -15,7 +15,7 @@
 ##  3. Circuit Diagram
 
 
-![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/11.png)
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/arm%20(2).png)
 
 
 
