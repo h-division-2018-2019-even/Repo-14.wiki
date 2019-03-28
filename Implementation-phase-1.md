@@ -22,6 +22,8 @@
 
 ##  4.Bill of Materials
 
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/New%20Microsoft%20Word%20Document%20(4)%20-%20Word%2028-03-2019%2013_42_00.png)
+
 
 
 
