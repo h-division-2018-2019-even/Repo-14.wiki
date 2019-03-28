@@ -83,7 +83,7 @@
 
 ## Final Circuit Design 
 
-![Screenshot (25)](https://user-images.githubusercontent.com/46970618/54339003-8cd03600-4659-11e9-9f78-ff049ac77c5c.png)
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/final.png)
 
 
 
