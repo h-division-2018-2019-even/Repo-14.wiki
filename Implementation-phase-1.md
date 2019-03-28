@@ -46,6 +46,7 @@
 
 ## 4. Bill of materials
 
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/New%20Microsoft%20Word%20Document%20(4)%20-%20Word%2028-03-2019%2014_10_09.png)
 
 
 #  Storage and moisture detection
@@ -75,7 +76,7 @@
 
 ## 4. Bill of materials
 
-
+![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/New%20Microsoft%20Word%20Document%20(4)%20-%20Word%2028-03-2019%2014_10_09.png)
 
 
 
