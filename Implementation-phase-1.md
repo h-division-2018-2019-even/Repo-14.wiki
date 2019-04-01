@@ -29,22 +29,17 @@
 
 #  Obstacle detection
 
-## 1. 3 D model
-
-
-## 2. Flowchart
+##  Flowchart
 
 
 ![Obstacle detection](https://user-images.githubusercontent.com/46970618/54306085-996b7480-45ee-11e9-9b88-6b07f1fdd12a.jpg)
 
 
-## 3. Circuit Diagram
+##  Circuit Diagram
 
 ![Screenshot (17)](https://user-images.githubusercontent.com/46970618/54338859-1a5f5600-4659-11e9-83c2-01c6f78199db.png)
 
-
-
-## 4. Bill of materials
+##  Bill of materials
 
 ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/New%20Microsoft%20Word%20Document%20(4)%20-%20Word%2028-03-2019%2014_10_09.png)
 
@@ -52,11 +47,7 @@
 #  Storage and moisture detection
 
 
-## 1. 3 D model
-
-
-
-## 2. Flowchart
+##  Flowchart
 
 (i) Storage
 
@@ -68,15 +59,19 @@
 
 
 
-## 3. Circuit Diagram
+##  Circuit Diagram
 
 ![Screenshot (18)](https://user-images.githubusercontent.com/46970618/54338564-40382b00-4658-11e9-9de7-1c64b8e1c5cb.png)
 
 
 
-## 4. Bill of materials
+##  Bill of materials
 
 ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/New%20Microsoft%20Word%20Document%20(4)%20-%20Word%2028-03-2019%2014_10_09.png)
+
+
+
+## Final 3D model design
 
 
 
