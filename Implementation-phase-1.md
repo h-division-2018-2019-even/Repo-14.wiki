@@ -9,8 +9,7 @@
 
 ## 2. Flowchart
 
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/46970618/56427795-b58fbf00-62da-11e9-9bb6-76bcca1ee056.jpg)
-
+![Untitled Diagram (3)](https://user-images.githubusercontent.com/46970618/56442459-78452480-630e-11e9-8c59-c4c931f79250.jpg)
 
 
 ##  3. Circuit Diagram
@@ -35,7 +34,12 @@
 | 10 | Motor Clamp | 4 |
 | 11 | Dummy Motor Clamp | 2 |
 | 12 | Double Sided Tape |... |
-| 13 |                   |    |
+| 13 |  Bread board      |  1  |
+|  14 | Base (Foam Board(10 mm))| ... |
+| 15 |  DC Motor (60 rpm) |  2 |
+| 16 | 2 Channel relay  |   2  |
+|  17 |  Lead acid battery | 1 |
+| 18 | Wheel  |  4 | 
   
 
 
