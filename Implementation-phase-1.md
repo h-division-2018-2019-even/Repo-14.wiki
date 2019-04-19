@@ -9,8 +9,9 @@
 
 ## 2. Flowchart
 
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/46970618/56427795-b58fbf00-62da-11e9-9bb6-76bcca1ee056.jpg)
 
-![Obstacle detection](https://user-images.githubusercontent.com/46970618/54306085-996b7480-45ee-11e9-9b88-6b07f1fdd12a.jpg)
+
 
 ##  3. Circuit Diagram
 
@@ -52,11 +53,6 @@
 
 
 
-
-
-## Final Circuit Design 
-
-![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/final.png)
 
 
 
