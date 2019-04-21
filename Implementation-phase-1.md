@@ -1,6 +1,6 @@
 # Obstacle Detection and Movement
 
-## 1. 3 D Model
+## 1 3 D Model
 
 ![Screenshot (34)](https://user-images.githubusercontent.com/46970618/56421264-4e184600-62bf-11e9-9631-d1dba2fa433f.png)
 
