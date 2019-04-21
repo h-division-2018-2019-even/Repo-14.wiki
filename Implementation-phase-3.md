@@ -1,13 +1,13 @@
 # Excavation system
 
-## 3 D Model 
+## 1) 3 D Model 
 
 ![Screenshot (40)](https://user-images.githubusercontent.com/46970618/56440914-ae7fa580-6308-11e9-9ff5-1a8f71347b19.png)
 
                                      ###  Final 3 D model of the product.  
 
 
-## Flowchart 
+## 2) Flowchart 
 
 ![Untitled Diagram (4)](https://user-images.githubusercontent.com/46970618/56473513-ee21cb00-6489-11e9-902f-00172e36620a.jpg)
 
@@ -17,7 +17,7 @@
                                   ###  Final flowchart comprising all the subsystems  
  
 
-## Circuit Design 
+## 3) Circuit Design 
 
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/46970618/56441312-4a5de100-630a-11e9-8b95-4c0dffffbfad.png)
