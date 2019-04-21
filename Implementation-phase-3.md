@@ -7,6 +7,7 @@
 
 ## Flowchart 
 
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/46970618/56471031-249c1d80-646b-11e9-8d73-b4e6eb0499de.jpg)
 
 
 ## Circuit Design 
