@@ -1,16 +1,16 @@
 # Moisture Detection and Storage
 
-## 3 D Model 
+## 1) 3 D Model 
 
 ![Screenshot (38)](https://user-images.githubusercontent.com/46970618/56432618-a8c79700-62eb-11e9-87c5-e0784ef1fb0a.png)
 
  
-## Flowchart 
+## 2) Flowchart 
 
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/46970618/56432606-98afb780-62eb-11e9-9aa7-ed8e616ce3fe.jpg)
 
 
-## Circuit Diagram 
+## 3) Circuit Diagram 
 
 ![Screenshot (32)](https://user-images.githubusercontent.com/46970618/56431707-62246d80-62e8-11e9-872d-24d6b4a42406.png)
 
