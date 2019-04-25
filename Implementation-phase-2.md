@@ -2,7 +2,8 @@
 
 ## 1) 3 D Model 
 
-![Screenshot (38)](https://user-images.githubusercontent.com/46970618/56432618-a8c79700-62eb-11e9-87c5-e0784ef1fb0a.png)
+![Screenshot (42)](https://user-images.githubusercontent.com/46970618/56718103-c49fc280-675b-11e9-906a-09059db06afa.png)
+
 
  
 ## 2) Flowchart 
