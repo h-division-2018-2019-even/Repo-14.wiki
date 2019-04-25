@@ -183,23 +183,57 @@ void loop()
   digitalWrite(ledPin, ledState);
 
   }
-  Serial.println(o_p);
+  
+
+Serial.println(o_p);
+
+
 Serial.println(distance);
+
+
   digitalWrite(trigPin,LOW);
+
+
   delay(2);
+
+
   digitalWrite(trigPin,HIGH);
+
+
   delay(2);
+
+
   digitalWrite(trigPin,LOW);
+
+
   duration=pulseIn(echoPin,HIGH);
+
+
   distance=(duration/58.2);
+
+
   if(distance<=5 && distance>0)
+
   {
+
     digitalWrite(22,LOW);
+
+
     digitalWrite(23,LOW);
+
+
     digitalWrite(6,LOW);
+
+
     digitalWrite(7,LOW);
+
+
   }
+
+
   else
+
+
   {
   
                 incomingByte = Serial.read();
@@ -255,21 +289,49 @@ Serial.println(distance);
     }
      else if(incomingByte == 32)
   {
-      digitalWrite(22,LOW);
+      
+
+digitalWrite(22,LOW);
+
+
       digitalWrite(23,LOW);
+
+
       digitalWrite(6,LOW);
+
+
       digitalWrite(7,LOW);
+
+
       digitalWrite(4,LOW);
+
+
       digitalWrite(5,LOW);        
    }
+
+
     else if(incomingByte == 55)
+
+
     {
+
+
       digitalWrite(4,LOW);
+
+
       digitalWrite(5,HIGH);
     }
-     else if(incomingByte == 56) 
+
+
+ 
+    else if(incomingByte == 56) 
+
+
   {
-      digitalWrite(4,HIGH);
+     
+ digitalWrite(4,HIGH);
+
+
       digitalWrite(5,LOW);     
   }
                   
