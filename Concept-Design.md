@@ -81,7 +81,8 @@
 
 2) Concept 2
     
- ![img_20190217_183620](https://user-images.githubusercontent.com/46970618/52913559-3cc5b400-32e5-11e9-9b47-b5c04e3cc60c.jpg) 
+ ![IMG_20190217_183620](https://user-images.githubusercontent.com/46970618/56719278-0e89a800-675e-11e9-8a3d-da55e7d30510.jpg)
+
 
 3) Concept 3
  ![](https://github.com/h-division-2018-2019-even/Repo-14/blob/master/IMG-20190218-WA0000.jpg)
