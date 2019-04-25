@@ -2,7 +2,8 @@
 
 ## 1) 3 D Model
 
-![Screenshot (34)](https://user-images.githubusercontent.com/46970618/56421264-4e184600-62bf-11e9-9631-d1dba2fa433f.png)
+![Screenshot (45)](https://user-images.githubusercontent.com/46970618/56719053-9cb15e80-675d-11e9-9d41-8f9a977b7f86.png)
+
 
 
 
